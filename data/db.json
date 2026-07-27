@@ -7427,11 +7427,11 @@
       "voided": false
     }
   ],
-  "nextOrNumber": 4796785,
+  "nextOrNumber": 4796786,
   "users": [
     {
       "username": "admin",
-      "name": "Juan D. Reyes",
+      "name": "Benedick F. Cruz",
       "position": "IT Administrator",
       "office": "MI",
       "level": 1,
@@ -7440,8 +7440,8 @@
     },
     {
       "username": "cashier1",
-      "name": "Maria L. Santos",
-      "position": "Cashier",
+      "name": "Nancy G. Soriaga",
+      "position": "Cashier / Administrative Officer V",
       "office": "AF",
       "level": 2,
       "supervisor": null,
@@ -7449,8 +7449,8 @@
     },
     {
       "username": "collector1",
-      "name": "Pedro C. Ramos",
-      "position": "Collecting Officer",
+      "name": "Mike Angielo B. Barrameda",
+      "position": "Collecting Officer / Administrative Assistant II",
       "office": "AF",
       "level": 3,
       "supervisor": "cashier1",
@@ -7460,7 +7460,7 @@
     {
       "username": "collector2",
       "name": "Ana M. Torres",
-      "position": "Special Collecting Officer",
+      "position": "Collecting Officer / Administrative Aide VI",
       "office": "AF",
       "level": 3,
       "supervisor": "cashier1",
