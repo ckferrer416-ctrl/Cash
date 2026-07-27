@@ -44,16 +44,8 @@ export default function LoginForm() {
   return (
     <div className="w-full max-w-sm">
       <div className="mb-8 text-center">
-        <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full border-2 border-seal text-seal">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
-            <path
-              d="M12 2 4 5v6c0 5 3.4 8.7 8 9 4.6-.3 8-4 8-9V5l-8-3Z"
-              stroke="currentColor"
-              strokeWidth="1.6"
-              strokeLinejoin="round"
-            />
-            <path d="M8.5 12.2 11 14.7l4.5-5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-          </svg>
+        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center">
+          <img src="/marina-logo.png" alt="MARINA" className="h-16 w-auto" />
         </div>
         <h1 className="font-display text-2xl text-ink">Cash Collection System</h1>
         <p className="mt-1 text-sm text-ink-soft">Maritime Industry Authority</p>
