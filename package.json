@@ -1,0 +1,24 @@
+{
+  "name": "cash-collection-webapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modernized web rewrite of the legacy Visual FoxPro Cash Collection System.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^16.2.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/postcss": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

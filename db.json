@@ -1,0 +1,7471 @@
+{
+  "offices": [
+    {
+      "code": "AF",
+      "name": "ADMINISTRATIVE AND FINANCE OFFICE (AFO)"
+    },
+    {
+      "code": "DS",
+      "name": "DOMESTIC SHIPPING OFFICE (DSO)"
+    },
+    {
+      "code": "FO",
+      "name": "FRANCHISING OFFICE (FO)"
+    },
+    {
+      "code": "MI",
+      "name": "MANAGEMENT INFORMATION SYSTEMS OFFICE"
+    },
+    {
+      "code": "MD",
+      "name": "MANPOWER DEVELOPMENT OFFICE (MDO)"
+    },
+    {
+      "code": "ML",
+      "name": "MARITIME LEGAL AFFAIRS OFFICE (MLAO)"
+    },
+    {
+      "code": "MS",
+      "name": "MARITIME SAFETY OFFICE"
+    },
+    {
+      "code": "OS",
+      "name": "OVERSEAS SHIPPING OFFICE (OSO)"
+    },
+    {
+      "code": "SR",
+      "name": "SHIPYARD REGULATION OFFICE"
+    },
+    {
+      "code": "EO",
+      "name": "ENFORCEMENT OFFICE (EO)"
+    },
+    {
+      "code": "ST",
+      "name": "OFFICE OF THE SEAFARER'S AFFAIRS"
+    }
+  ],
+  "particulars": [
+    {
+      "id": "AF16",
+      "office": "AF",
+      "code": "16",
+      "name": "Additional Compensation",
+      "uacsAccount": "",
+      "oldAccount": "708",
+      "fee": null
+    },
+    {
+      "id": "AF22",
+      "office": "AF",
+      "code": "22",
+      "name": "Advances to Officers and Employees",
+      "uacsAccount": "19901040 00",
+      "oldAccount": "134",
+      "fee": null
+    },
+    {
+      "id": "AF04",
+      "office": "AF",
+      "code": "04",
+      "name": "Cash - Disbursing Officer",
+      "uacsAccount": "10104040 00",
+      "oldAccount": "103",
+      "fee": null
+    },
+    {
+      "id": "AF21",
+      "office": "AF",
+      "code": "21",
+      "name": "Cash Bond",
+      "uacsAccount": "",
+      "oldAccount": "429",
+      "fee": null
+    },
+    {
+      "id": "AF01",
+      "office": "AF",
+      "code": "01",
+      "name": "Certification",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "AF02",
+      "office": "AF",
+      "code": "02",
+      "name": "Certified True Copy",
+      "uacsAccount": "40201110 99",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "AF30",
+      "office": "AF",
+      "code": "30",
+      "name": "DUE TO NGA'S",
+      "uacsAccount": "20201050 01",
+      "oldAccount": "416",
+      "fee": null
+    },
+    {
+      "id": "AF07",
+      "office": "AF",
+      "code": "07",
+      "name": "Dividend Income",
+      "uacsAccount": "",
+      "oldAccount": "661",
+      "fee": null
+    },
+    {
+      "id": "AF96",
+      "office": "AF",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "40104010 00",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "AF06",
+      "office": "AF",
+      "code": "06",
+      "name": "Due from Officers and Employees",
+      "uacsAccount": "10399020 00",
+      "oldAccount": "123",
+      "fee": null
+    },
+    {
+      "id": "AF11",
+      "office": "AF",
+      "code": "11",
+      "name": "Fines and Penalties",
+      "uacsAccount": "",
+      "oldAccount": "629",
+      "fee": null
+    },
+    {
+      "id": "AF10",
+      "office": "AF",
+      "code": "10",
+      "name": "Gain/Loss on Sale of Disposed Assets",
+      "uacsAccount": "40501040 00",
+      "oldAccount": "623",
+      "fee": null
+    },
+    {
+      "id": "AF08",
+      "office": "AF",
+      "code": "08",
+      "name": "Grants and Donations",
+      "uacsAccount": "",
+      "oldAccount": "662",
+      "fee": null
+    },
+    {
+      "id": "AF27",
+      "office": "AF",
+      "code": "27",
+      "name": "Insurance Income",
+      "uacsAccount": "",
+      "oldAccount": "663",
+      "fee": null
+    },
+    {
+      "id": "AF29",
+      "office": "AF",
+      "code": "29",
+      "name": "Interest Income-BTR",
+      "uacsAccount": "",
+      "oldAccount": "664",
+      "fee": null
+    },
+    {
+      "id": "AF09",
+      "office": "AF",
+      "code": "09",
+      "name": "Miscellaneous Income",
+      "uacsAccount": "40501990 99",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "AF24",
+      "office": "AF",
+      "code": "24",
+      "name": "Other Payables",
+      "uacsAccount": "",
+      "oldAccount": "429",
+      "fee": null
+    },
+    {
+      "id": "AF26",
+      "office": "AF",
+      "code": "26",
+      "name": "Other Receivables",
+      "uacsAccount": "10305990 00",
+      "oldAccount": "149",
+      "fee": null
+    },
+    {
+      "id": "AF12",
+      "office": "AF",
+      "code": "12",
+      "name": "Payroll Fund",
+      "uacsAccount": "",
+      "oldAccount": "105",
+      "fee": null
+    },
+    {
+      "id": "AF25",
+      "office": "AF",
+      "code": "25",
+      "name": "Performance/Bidder/Bail Bonds Payable",
+      "uacsAccount": "20401010 00",
+      "oldAccount": "427",
+      "fee": null
+    },
+    {
+      "id": "AF15",
+      "office": "AF",
+      "code": "15",
+      "name": "Personal Economic Relief Allowance",
+      "uacsAccount": "",
+      "oldAccount": "707",
+      "fee": null
+    },
+    {
+      "id": "AF05",
+      "office": "AF",
+      "code": "05",
+      "name": "Petty Cash Fund",
+      "uacsAccount": "10101020 00",
+      "oldAccount": "104",
+      "fee": null
+    },
+    {
+      "id": "AF23",
+      "office": "AF",
+      "code": "23",
+      "name": "Receivable - Disallowance/Charges",
+      "uacsAccount": "20401080 00",
+      "oldAccount": "146",
+      "fee": null
+    },
+    {
+      "id": "AF17",
+      "office": "AF",
+      "code": "17",
+      "name": "Representation Allowance",
+      "uacsAccount": "",
+      "oldAccount": "710",
+      "fee": null
+    },
+    {
+      "id": "AF20",
+      "office": "AF",
+      "code": "20",
+      "name": "Retained Earnings",
+      "uacsAccount": "",
+      "oldAccount": "481",
+      "fee": null
+    },
+    {
+      "id": "AF14",
+      "office": "AF",
+      "code": "14",
+      "name": "Salaries and Wages (Casual)",
+      "uacsAccount": "",
+      "oldAccount": "706",
+      "fee": null
+    },
+    {
+      "id": "AF13",
+      "office": "AF",
+      "code": "13",
+      "name": "Salaries and Wages (Regular)",
+      "uacsAccount": "",
+      "oldAccount": "701",
+      "fee": null
+    },
+    {
+      "id": "AF18",
+      "office": "AF",
+      "code": "18",
+      "name": "Transportation Allowance",
+      "uacsAccount": "",
+      "oldAccount": "711",
+      "fee": null
+    },
+    {
+      "id": "AF19",
+      "office": "AF",
+      "code": "19",
+      "name": "Travel Expenses (Local)",
+      "uacsAccount": "",
+      "oldAccount": "751",
+      "fee": null
+    },
+    {
+      "id": "AF28",
+      "office": "AF",
+      "code": "28",
+      "name": "Travelling Expenses - Foreign",
+      "uacsAccount": "",
+      "oldAccount": "752",
+      "fee": null
+    },
+    {
+      "id": "AF03",
+      "office": "AF",
+      "code": "03",
+      "name": "Xerox",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "AFX1",
+      "office": "AF",
+      "code": "X1",
+      "name": "xxx  CANCELLED  (Treasury) xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "AFXX",
+      "office": "AF",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "DS12",
+      "office": "DS",
+      "code": "12",
+      "name": "Accr/Renewal under MC 79/79-A",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS11",
+      "office": "DS",
+      "code": "11",
+      "name": "Accreditation under MC No. 9",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS54",
+      "office": "DS",
+      "code": "54",
+      "name": "Affidavit of Loss",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "DS55",
+      "office": "DS",
+      "code": "55",
+      "name": "Amendment of Chattel Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS06",
+      "office": "DS",
+      "code": "06",
+      "name": "Amendment to BBC Agreement",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": 1200.0
+    },
+    {
+      "id": "DS17",
+      "office": "DS",
+      "code": "17",
+      "name": "Amendment to Special Permit",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": 360.0
+    },
+    {
+      "id": "DS56",
+      "office": "DS",
+      "code": "56",
+      "name": "Annotation of Chattel Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS26",
+      "office": "DS",
+      "code": "26",
+      "name": "Annual Report Form",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "DS20",
+      "office": "DS",
+      "code": "20",
+      "name": "Annual Report Forms",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "DS08",
+      "office": "DS",
+      "code": "08",
+      "name": "Auth to Sell Imported Vessel (Local Sale)/Loc Purc",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS63",
+      "office": "DS",
+      "code": "63",
+      "name": "Bay & River License (BRL)",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "DS32",
+      "office": "DS",
+      "code": "32",
+      "name": "Builders & Construction Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS49",
+      "office": "DS",
+      "code": "49",
+      "name": "Cancellation/Release of Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS36",
+      "office": "DS",
+      "code": "36",
+      "name": "Cert of Deletion from Phil Registry",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS19",
+      "office": "DS",
+      "code": "19",
+      "name": "Certificate of Inspection",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS34",
+      "office": "DS",
+      "code": "34",
+      "name": "Certificate of Ownership (CO)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS33",
+      "office": "DS",
+      "code": "33",
+      "name": "Certificate of Vessel Registry (CVR)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS21",
+      "office": "DS",
+      "code": "21",
+      "name": "Certification",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "DS42",
+      "office": "DS",
+      "code": "42",
+      "name": "Change Officers",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS44",
+      "office": "DS",
+      "code": "44",
+      "name": "Change of Company Name",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS37",
+      "office": "DS",
+      "code": "37",
+      "name": "Change of Engine",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS38",
+      "office": "DS",
+      "code": "38",
+      "name": "Change of Homeport",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS41",
+      "office": "DS",
+      "code": "41",
+      "name": "Change of Ownership",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS39",
+      "office": "DS",
+      "code": "39",
+      "name": "Change of Service",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS43",
+      "office": "DS",
+      "code": "43",
+      "name": "Change of Trading Status",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS40",
+      "office": "DS",
+      "code": "40",
+      "name": "Change of Vessel Name Reservation",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS53",
+      "office": "DS",
+      "code": "53",
+      "name": "Charter Parties and Instrument",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "DS18",
+      "office": "DS",
+      "code": "18",
+      "name": "Civil Liability Certificate (CLC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": 1200.0
+    },
+    {
+      "id": "DS57",
+      "office": "DS",
+      "code": "57",
+      "name": "Clearance",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS62",
+      "office": "DS",
+      "code": "62",
+      "name": "Coastwise License (CWL)",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "DS27",
+      "office": "DS",
+      "code": "27",
+      "name": "Company Registration",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS61",
+      "office": "DS",
+      "code": "61",
+      "name": "Continouos Synopsis Record",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS51",
+      "office": "DS",
+      "code": "51",
+      "name": "Deck/Engine Logbook",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS69",
+      "office": "DS",
+      "code": "33",
+      "name": "Deed of Sale",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS58",
+      "office": "DS",
+      "code": "58",
+      "name": "Deletion of Annotation of Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS52",
+      "office": "DS",
+      "code": "52",
+      "name": "Dispensation Permit",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "DS96",
+      "office": "DS",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "40104010 00",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "DS60",
+      "office": "DS",
+      "code": "60",
+      "name": "Domestic Shipping Registry Receipt (DSRR)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS47",
+      "office": "DS",
+      "code": "47",
+      "name": "Energy Tax",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS23",
+      "office": "DS",
+      "code": "23",
+      "name": "Exemption Permit",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS50",
+      "office": "DS",
+      "code": "50",
+      "name": "Expedite",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS22",
+      "office": "DS",
+      "code": "22",
+      "name": "Exportation",
+      "uacsAccount": "40201010 02",
+      "oldAccount": "605",
+      "fee": 3000.0
+    },
+    {
+      "id": "DS10",
+      "office": "DS",
+      "code": "10",
+      "name": "Ext of validity to import/BBC/LP Contract",
+      "uacsAccount": "40201010 01",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS98",
+      "office": "DS",
+      "code": "98",
+      "name": "Fines and Penalties",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "DS48",
+      "office": "DS",
+      "code": "48",
+      "name": "General Documentation Fee",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS09",
+      "office": "DS",
+      "code": "09",
+      "name": "Import/Renewal of Vessel, Spare Parts & Mar Engine",
+      "uacsAccount": "40201010 01",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS14",
+      "office": "DS",
+      "code": "14",
+      "name": "Indorsements",
+      "uacsAccount": "40201040 03",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "DS45",
+      "office": "DS",
+      "code": "45",
+      "name": "Liens and Encumbrances",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS59",
+      "office": "DS",
+      "code": "59",
+      "name": "Notation of Transfer of Records &/or Encumbrance",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS99",
+      "office": "DS",
+      "code": "99",
+      "name": "Other Payment / Additional Payment",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "DS26",
+      "office": "DS",
+      "code": "26",
+      "name": "PSRS",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "DS07",
+      "office": "DS",
+      "code": "07",
+      "name": "Perm Conversion of Vess Trading Stat fr Ovs to Dom",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "605",
+      "fee": 15840.0
+    },
+    {
+      "id": "DS66",
+      "office": "DS",
+      "code": "66",
+      "name": "Pleasure Yacht License (PYL)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS46",
+      "office": "DS",
+      "code": "46",
+      "name": "Pleasure Yacht Registration",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS05",
+      "office": "DS",
+      "code": "05",
+      "name": "Pre-Termination of BBC Contract",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": 600.0
+    },
+    {
+      "id": "DS13",
+      "office": "DS",
+      "code": "13",
+      "name": "Re-issuance of Accreditation",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": 600.0
+    },
+    {
+      "id": "DS64",
+      "office": "DS",
+      "code": "64",
+      "name": "Registration of Logbook",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS35",
+      "office": "DS",
+      "code": "35",
+      "name": "Reissuance of CO/CVR",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "DS15",
+      "office": "DS",
+      "code": "15",
+      "name": "Request for Transfer of Rights",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "DS16",
+      "office": "DS",
+      "code": "16",
+      "name": "SP for Foreign-Owned/Reg Vess & Phil OVs in Dom Tr",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS65",
+      "office": "DS",
+      "code": "65",
+      "name": "Special Permit (SP) to Navigate",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS24",
+      "office": "DS",
+      "code": "24",
+      "name": "Supernumerary",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": 3900.0
+    },
+    {
+      "id": "DS25",
+      "office": "DS",
+      "code": "25",
+      "name": "Supervision Fees",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "DS97",
+      "office": "DS",
+      "code": "97",
+      "name": "Surcharge",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "DS68",
+      "office": "DS",
+      "code": "68",
+      "name": "Surcharge (Tonnage Fee)",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "DS67",
+      "office": "DS",
+      "code": "67",
+      "name": "Tonnage Fee",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "DS02",
+      "office": "DS",
+      "code": "02",
+      "name": "Vessel Acquisition thru Bareboat Chartering",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS01",
+      "office": "DS",
+      "code": "01",
+      "name": "Vessel Acquisition thru Importation",
+      "uacsAccount": "40201010 01",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS04",
+      "office": "DS",
+      "code": "04",
+      "name": "Vessel Acquisition thru LIP",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DS03",
+      "office": "DS",
+      "code": "03",
+      "name": "Vessel Acquisition thru Local Charter",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "DSXX",
+      "office": "DS",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "EO02",
+      "office": "EO",
+      "code": "02",
+      "name": "Certification",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "EO96",
+      "office": "EO",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "40104010 00",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "EO98",
+      "office": "EO",
+      "code": "98",
+      "name": "Fines and Penalties",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "EO01",
+      "office": "EO",
+      "code": "01",
+      "name": "Inspection Fee",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "EO03",
+      "office": "EO",
+      "code": "03",
+      "name": "Service Income",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "FO03",
+      "office": "FO",
+      "code": "03",
+      "name": "Amendment of CPC (Existing CPC/Pending Applic)",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO02",
+      "office": "FO",
+      "code": "02",
+      "name": "CPC Exemption",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO04",
+      "office": "FO",
+      "code": "04",
+      "name": "CPC Extension",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO18",
+      "office": "FO",
+      "code": "18",
+      "name": "Certification",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO12",
+      "office": "FO",
+      "code": "12",
+      "name": "Change of Company / Vessel Name",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO14",
+      "office": "FO",
+      "code": "14",
+      "name": "Complaint / Opposition",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO21",
+      "office": "FO",
+      "code": "21",
+      "name": "Deregulated Rates",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO96",
+      "office": "FO",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "40104010 00",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "FO17",
+      "office": "FO",
+      "code": "17",
+      "name": "Expedite Fee",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO06",
+      "office": "FO",
+      "code": "06",
+      "name": "Extension of Provisional Authority",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO09",
+      "office": "FO",
+      "code": "09",
+      "name": "Extension of Special Permit",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO98",
+      "office": "FO",
+      "code": "98",
+      "name": "Fines and Penalties",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "FO15",
+      "office": "FO",
+      "code": "15",
+      "name": "Iss/Reiss of Notice of Hearing for Publ/Republicat",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO16",
+      "office": "FO",
+      "code": "16",
+      "name": "Motions",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO01",
+      "office": "FO",
+      "code": "01",
+      "name": "New / Renewal of CPC",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO24",
+      "office": "FO",
+      "code": "24",
+      "name": "Other Charges",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "FO99",
+      "office": "FO",
+      "code": "99",
+      "name": "Other Payment / Additional Payment",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "FO13",
+      "office": "FO",
+      "code": "13",
+      "name": "Petitions",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO11",
+      "office": "FO",
+      "code": "11",
+      "name": "Pro-poor",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO05",
+      "office": "FO",
+      "code": "05",
+      "name": "Provisional Authority",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO07",
+      "office": "FO",
+      "code": "07",
+      "name": "Renewal of Provisional Authority",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO22",
+      "office": "FO",
+      "code": "22",
+      "name": "Sale and Transfer",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO08",
+      "office": "FO",
+      "code": "08",
+      "name": "Special Permit",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO10",
+      "office": "FO",
+      "code": "10",
+      "name": "Special Permit Renewal",
+      "uacsAccount": "40201050 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO20",
+      "office": "FO",
+      "code": "20",
+      "name": "Supervision Fee",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FO23",
+      "office": "FO",
+      "code": "23",
+      "name": "Surcharge",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "FO25",
+      "office": "FO",
+      "code": "25",
+      "name": "UP Legal Research Fee",
+      "uacsAccount": "20201050 01",
+      "oldAccount": "131",
+      "fee": 10.0
+    },
+    {
+      "id": "FO19",
+      "office": "FO",
+      "code": "19",
+      "name": "Upward Adjustment of Rates",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "FOXX",
+      "office": "FO",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "MD39",
+      "office": "MD",
+      "code": "39",
+      "name": "Accr of Maritime Training Ctr (Accreditation Fee)",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": 15000.0
+    },
+    {
+      "id": "MD36",
+      "office": "MD",
+      "code": "36",
+      "name": "Accr of Maritime Training Ctr (Filing Fee)",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": 250.0
+    },
+    {
+      "id": "MD37",
+      "office": "MD",
+      "code": "37",
+      "name": "Accr of Maritime Training Ctr (Inspection Fee)",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": 200.0
+    },
+    {
+      "id": "MD38",
+      "office": "MD",
+      "code": "38",
+      "name": "Accr of Maritime Training Ctr (Re-inspection Fee)",
+      "uacsAccount": "",
+      "oldAccount": "617",
+      "fee": 250.0
+    },
+    {
+      "id": "MD46",
+      "office": "MD",
+      "code": "46",
+      "name": "Accreditation Fee (Maritime School)",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MD40",
+      "office": "MD",
+      "code": "40",
+      "name": "Apprentice Logbook /Training Record Book",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": 100.0
+    },
+    {
+      "id": "MD04",
+      "office": "MD",
+      "code": "04",
+      "name": "Authentication Of Certificates",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": 65.0
+    },
+    {
+      "id": "MD49",
+      "office": "MD",
+      "code": "49",
+      "name": "Boat Captain 1 (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD56",
+      "office": "MD",
+      "code": "56",
+      "name": "Boat Captain 1 (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD50",
+      "office": "MD",
+      "code": "50",
+      "name": "Boat Captain 2 (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD57",
+      "office": "MD",
+      "code": "57",
+      "name": "Boat Captain 2 (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD51",
+      "office": "MD",
+      "code": "51",
+      "name": "Boat Captain 3 (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD58",
+      "office": "MD",
+      "code": "58",
+      "name": "Boat Captain 3 (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD33",
+      "office": "MD",
+      "code": "33",
+      "name": "Boat Captain/MD Mechanic (License Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 1040.0
+    },
+    {
+      "id": "MD88",
+      "office": "MD",
+      "code": "88",
+      "name": "Certification",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": 160.0
+    },
+    {
+      "id": "MD96",
+      "office": "MD",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "MD45",
+      "office": "MD",
+      "code": "45",
+      "name": "Filing & Inspection Fee (Maritime School)",
+      "uacsAccount": "",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MD20",
+      "office": "MD",
+      "code": "20",
+      "name": "Harbor Pilot (Examination Fee)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": 3000.0
+    },
+    {
+      "id": "MD21",
+      "office": "MD",
+      "code": "21",
+      "name": "Harbor Pilot (License Fee)",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": 10000.0
+    },
+    {
+      "id": "MD22",
+      "office": "MD",
+      "code": "22",
+      "name": "Harbor Pilot (Re-issuance of License)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 5000.0
+    },
+    {
+      "id": "MD23",
+      "office": "MD",
+      "code": "23",
+      "name": "Harbor Pilot (Replacement of Lost/Damaged License)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 5000.0
+    },
+    {
+      "id": "MD43",
+      "office": "MD",
+      "code": "43",
+      "name": "MC Book",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": 120.0
+    },
+    {
+      "id": "MD47",
+      "office": "MD",
+      "code": "47",
+      "name": "Major Patron (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD24",
+      "office": "MD",
+      "code": "24",
+      "name": "Major Patron (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": 500.0
+    },
+    {
+      "id": "MD25",
+      "office": "MD",
+      "code": "25",
+      "name": "Major Patron (License Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 1300.0
+    },
+    {
+      "id": "MD27",
+      "office": "MD",
+      "code": "27",
+      "name": "Major Patron (Repl Lost/Damaged License)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 1000.0
+    },
+    {
+      "id": "MD26",
+      "office": "MD",
+      "code": "26",
+      "name": "Major Patron (Revalidation of License)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 800.0
+    },
+    {
+      "id": "MD52",
+      "office": "MD",
+      "code": "52",
+      "name": "Marine Diesel Mech 1 (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD59",
+      "office": "MD",
+      "code": "59",
+      "name": "Marine Diesel Mech 1 (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD53",
+      "office": "MD",
+      "code": "53",
+      "name": "Marine Diesel Mech 2 (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD60",
+      "office": "MD",
+      "code": "60",
+      "name": "Marine Diesel Mech 2 (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD48",
+      "office": "MD",
+      "code": "48",
+      "name": "Minor Patron (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD28",
+      "office": "MD",
+      "code": "28",
+      "name": "Minor Patron (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": 400.0
+    },
+    {
+      "id": "MD29",
+      "office": "MD",
+      "code": "29",
+      "name": "Minor Patron (License Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 900.0
+    },
+    {
+      "id": "MD31",
+      "office": "MD",
+      "code": "31",
+      "name": "Minor Patron (Repl of  Lost/Damaged License)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 900.0
+    },
+    {
+      "id": "MD30",
+      "office": "MD",
+      "code": "30",
+      "name": "Minor Patron (Revalidation of License)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": 700.0
+    },
+    {
+      "id": "MD54",
+      "office": "MD",
+      "code": "54",
+      "name": "Motorman (Cert of Marine Profession)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD61",
+      "office": "MD",
+      "code": "61",
+      "name": "Motorman (Exam Fee)",
+      "uacsAccount": "",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MD42",
+      "office": "MD",
+      "code": "42",
+      "name": "Other Examination Fee",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MD99",
+      "office": "MD",
+      "code": "99",
+      "name": "Other Payment/Additional Payment",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MD41",
+      "office": "MD",
+      "code": "41",
+      "name": "Penalties- Case No.",
+      "uacsAccount": "",
+      "oldAccount": "629",
+      "fee": null
+    },
+    {
+      "id": "MD02",
+      "office": "MD",
+      "code": "02",
+      "name": "D-COC (Expedite)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MD01",
+      "office": "MD",
+      "code": "01",
+      "name": "D-COC (Regular)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": 800.0
+    },
+    {
+      "id": "MD03",
+      "office": "MD",
+      "code": "03",
+      "name": "D-COC (Replacement of Lost/Damaged)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MD35",
+      "office": "MD",
+      "code": "35",
+      "name": "Recurrency Training on SAFENAV Fee",
+      "uacsAccount": "",
+      "oldAccount": "622",
+      "fee": 3500.0
+    },
+    {
+      "id": "MD17",
+      "office": "MD",
+      "code": "17",
+      "name": "SIRB:  On Board",
+      "uacsAccount": "",
+      "oldAccount": "621",
+      "fee": 1500.0
+    },
+    {
+      "id": "MD06",
+      "office": "MD",
+      "code": "06",
+      "name": "SIRB:  Re/Issuance  (Expedite)",
+      "uacsAccount": "",
+      "oldAccount": "621",
+      "fee": 1500.0
+    },
+    {
+      "id": "MD05",
+      "office": "MD",
+      "code": "05",
+      "name": "SIRB:  Re/Issuance (Regular)",
+      "uacsAccount": "",
+      "oldAccount": "621",
+      "fee": 800.0
+    },
+    {
+      "id": "MDXX",
+      "office": "MD",
+      "code": "XX",
+      "name": "Xxx  CANCELLED  Xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "MD44",
+      "office": "MD",
+      "code": "44",
+      "name": "Year Book",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "MI02",
+      "office": "MI",
+      "code": "02",
+      "name": "CD Copy",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "MI03",
+      "office": "MI",
+      "code": "03",
+      "name": "Posting to MARINA website",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MI01",
+      "office": "MI",
+      "code": "01",
+      "name": "Vessel Name Clearance",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "MIXX",
+      "office": "MI",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "ML02",
+      "office": "ML",
+      "code": "02",
+      "name": "Accr of Liaison Officers (LO's)",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ML04",
+      "office": "ML",
+      "code": "04",
+      "name": "Certification",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ML96",
+      "office": "ML",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "ML98",
+      "office": "ML",
+      "code": "98",
+      "name": "Fines and Penalties (Others)",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "ML05",
+      "office": "ML",
+      "code": "05",
+      "name": "Fines and Penalties (SIRB)",
+      "uacsAccount": "",
+      "oldAccount": "629",
+      "fee": null
+    },
+    {
+      "id": "ML01",
+      "office": "ML",
+      "code": "01",
+      "name": "Indorsements",
+      "uacsAccount": "",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "ML03",
+      "office": "ML",
+      "code": "03",
+      "name": "MC Book",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "ML99",
+      "office": "ML",
+      "code": "99",
+      "name": "Other Payment/Additional Payment",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MLXX",
+      "office": "ML",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "MS08",
+      "office": "MS",
+      "code": "08",
+      "name": "Accr of Underwater Surveying Co.",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS62",
+      "office": "MS",
+      "code": "62",
+      "name": "Accreditation under MC 65",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS71",
+      "office": "MS",
+      "code": "71",
+      "name": "Affidavit of Loss",
+      "uacsAccount": "40201130 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS51",
+      "office": "MS",
+      "code": "51",
+      "name": "Air Ticket",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS58",
+      "office": "MS",
+      "code": "58",
+      "name": "Amendment of Chattel Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS55",
+      "office": "MS",
+      "code": "55",
+      "name": "Annotation of Chattel Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS69",
+      "office": "MS",
+      "code": "69",
+      "name": "Annual Report",
+      "uacsAccount": "40201130 99",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "MS48",
+      "office": "MS",
+      "code": "48",
+      "name": "Auditor's Fee",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS65",
+      "office": "MS",
+      "code": "65",
+      "name": "Bareboat Charter",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS78",
+      "office": "MS",
+      "code": "78",
+      "name": "Bay and River License (BRL)",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MS40",
+      "office": "MS",
+      "code": "40",
+      "name": "Boat Captain/Boat Engineers",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS32",
+      "office": "MS",
+      "code": "32",
+      "name": "Bucus Release Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS18",
+      "office": "MS",
+      "code": "18",
+      "name": "Builders and Construction Cert",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS57",
+      "office": "MS",
+      "code": "57",
+      "name": "Cancellation of Notice of Levy",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS54",
+      "office": "MS",
+      "code": "54",
+      "name": "Cancellation/Release of Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS82",
+      "office": "MS",
+      "code": "82",
+      "name": "Cargo Ship Safety Cert (CSSC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS30",
+      "office": "MS",
+      "code": "30",
+      "name": "Cargo Ship Safety Construction Cert (CSSCC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS31",
+      "office": "MS",
+      "code": "31",
+      "name": "Cargo Ship Safety Equipment Cert (CSSEC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS09",
+      "office": "MS",
+      "code": "09",
+      "name": "Cert of Deletion from Phil Registry",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS10",
+      "office": "MS",
+      "code": "10",
+      "name": "Cert of Inspection / SCI / Short Internatio",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS81",
+      "office": "MS",
+      "code": "81",
+      "name": "Certificate of Fitness",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS29",
+      "office": "MS",
+      "code": "29",
+      "name": "Certificate of Non-Encumbrances",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS74",
+      "office": "MS",
+      "code": "74",
+      "name": "Certificate of Number (CN)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS03",
+      "office": "MS",
+      "code": "03",
+      "name": "Certificate of Ownership (CO)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS02",
+      "office": "MS",
+      "code": "02",
+      "name": "Certificate of Vessel Registry (CVR)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS34",
+      "office": "MS",
+      "code": "34",
+      "name": "Certification",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS24",
+      "office": "MS",
+      "code": "24",
+      "name": "Change Officers",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS26",
+      "office": "MS",
+      "code": "26",
+      "name": "Change of Company Name",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS19",
+      "office": "MS",
+      "code": "19",
+      "name": "Change of Engine",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS20",
+      "office": "MS",
+      "code": "20",
+      "name": "Change of Homeport",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS23",
+      "office": "MS",
+      "code": "23",
+      "name": "Change of Ownership",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS21",
+      "office": "MS",
+      "code": "21",
+      "name": "Change of Service",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS25",
+      "office": "MS",
+      "code": "25",
+      "name": "Change of Trading Status",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS22",
+      "office": "MS",
+      "code": "22",
+      "name": "Change of Vessel Name Reservation",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS66",
+      "office": "MS",
+      "code": "66",
+      "name": "Charter Parties and Instrument",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS76",
+      "office": "MS",
+      "code": "76",
+      "name": "Coastwise License (CWL)",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MS84",
+      "office": "MS",
+      "code": "84",
+      "name": "Continuous Synopsis Record (CSR)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS38",
+      "office": "MS",
+      "code": "38",
+      "name": "Customs Release",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS61",
+      "office": "MS",
+      "code": "61",
+      "name": "Deck/Engine Logbook / Rollbook",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS17",
+      "office": "MS",
+      "code": "17",
+      "name": "Deed of Sale",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS35",
+      "office": "MS",
+      "code": "35",
+      "name": "Deed of Transfer",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS56",
+      "office": "MS",
+      "code": "56",
+      "name": "Deletion of Annotation of Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS63",
+      "office": "MS",
+      "code": "63",
+      "name": "Dispensation Permit",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS49",
+      "office": "MS",
+      "code": "49",
+      "name": "Document Review",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS96",
+      "office": "MS",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "40104010 00",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "MS72",
+      "office": "MS",
+      "code": "72",
+      "name": "Domestic Ship Registry Receipt (DSRR)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS39",
+      "office": "MS",
+      "code": "39",
+      "name": "Energy Tax",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS07",
+      "office": "MS",
+      "code": "07",
+      "name": "Exemption Certificate (EC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS60",
+      "office": "MS",
+      "code": "60",
+      "name": "Expedite",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS98",
+      "office": "MS",
+      "code": "98",
+      "name": "Fines and Penalties",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "MS70",
+      "office": "MS",
+      "code": "70",
+      "name": "Fire Safety Operation Booklet",
+      "uacsAccount": "40201130 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS73",
+      "office": "MS",
+      "code": "73",
+      "name": "Fishing Vessel Safety Certificate (FVSC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "617",
+      "fee": 1500.0
+    },
+    {
+      "id": "MS52",
+      "office": "MS",
+      "code": "52",
+      "name": "General Documentation Fee",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS83",
+      "office": "MS",
+      "code": "83",
+      "name": "High-Speed Craft Safety Certificate (HSCSC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS43",
+      "office": "MS",
+      "code": "43",
+      "name": "ISM - Company Audit",
+      "uacsAccount": "40201130 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS42",
+      "office": "MS",
+      "code": "42",
+      "name": "ISM - Ship Audit",
+      "uacsAccount": "40201130 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS15",
+      "office": "MS",
+      "code": "15",
+      "name": "Indorsement of Loadline",
+      "uacsAccount": "40201040 03",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS50",
+      "office": "MS",
+      "code": "50",
+      "name": "Initial Visit",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS14",
+      "office": "MS",
+      "code": "14",
+      "name": "Inspection Fees (IF)",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS11",
+      "office": "MS",
+      "code": "11",
+      "name": "Interim Cert of Inspection",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS16",
+      "office": "MS",
+      "code": "16",
+      "name": "Letter / Authorization to Class Society",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS85",
+      "office": "MS",
+      "code": "85",
+      "name": "Letter Authorization to Class",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS28",
+      "office": "MS",
+      "code": "28",
+      "name": "Liens and Encumbrances",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS68",
+      "office": "MS",
+      "code": "68",
+      "name": "Maintenance Plan",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS12",
+      "office": "MS",
+      "code": "12",
+      "name": "Manning Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS59",
+      "office": "MS",
+      "code": "59",
+      "name": "Mortgage Hypothecation",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS80",
+      "office": "MS",
+      "code": "80",
+      "name": "Motor Boat Operator License (MBOL)",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "MS45",
+      "office": "MS",
+      "code": "45",
+      "name": "NSM - Company Audit",
+      "uacsAccount": "40201130 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS44",
+      "office": "MS",
+      "code": "44",
+      "name": "NSM - Ship Audit",
+      "uacsAccount": "40201130 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS46",
+      "office": "MS",
+      "code": "46",
+      "name": "NSM Certification Process",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS47",
+      "office": "MS",
+      "code": "47",
+      "name": "NSM Model Manual",
+      "uacsAccount": "40201130 03",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS05",
+      "office": "MS",
+      "code": "05",
+      "name": "Notation of Transfer of Records &/or Encumbrance",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS99",
+      "office": "MS",
+      "code": "99",
+      "name": "Other Payment/Additional Payment",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS79",
+      "office": "MS",
+      "code": "79",
+      "name": "Passenger Ship Safety Certificate (PSSC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS75",
+      "office": "MS",
+      "code": "75",
+      "name": "Permit to Operate (PO)",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS77",
+      "office": "MS",
+      "code": "77",
+      "name": "Pleasure Yacht License (PYL)",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS37",
+      "office": "MS",
+      "code": "37",
+      "name": "Pleasure Yacht Registration",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS53",
+      "office": "MS",
+      "code": "53",
+      "name": "Registration of Chattel Mortgage",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS04",
+      "office": "MS",
+      "code": "04",
+      "name": "Reissuance of CO/CVR",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS41",
+      "office": "MS",
+      "code": "41",
+      "name": "Renewal of Boat Captain/Engineers",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS06",
+      "office": "MS",
+      "code": "06",
+      "name": "SP to Navigate/Non-Paying Pass/Tow/Operate",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": 480.0
+    },
+    {
+      "id": "MS36",
+      "office": "MS",
+      "code": "36",
+      "name": "SPUO",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS13",
+      "office": "MS",
+      "code": "13",
+      "name": "Special Manning Cert",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "MS64",
+      "office": "MS",
+      "code": "64",
+      "name": "Supernumerary",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS97",
+      "office": "MS",
+      "code": "97",
+      "name": "Surcharge",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "MS01",
+      "office": "MS",
+      "code": "01",
+      "name": "Survey/Inspection Fee of Vessel (SIF)",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MS27",
+      "office": "MS",
+      "code": "27",
+      "name": "Tonnage Fee",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "MS67",
+      "office": "MS",
+      "code": "67",
+      "name": "Training Manual",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "MS33",
+      "office": "MS",
+      "code": "33",
+      "name": "Vessel Inspection for Bucus Release",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "MSXX",
+      "office": "MS",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "OS16",
+      "office": "OS",
+      "code": "16",
+      "name": "",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "OS01",
+      "office": "OS",
+      "code": "01",
+      "name": "Accr of Ovs Shpg Co (MC 33A, s. 1990)",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": 8000.0
+    },
+    {
+      "id": "OS03",
+      "office": "OS",
+      "code": "03",
+      "name": "Accr under M.C. No. 181",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OS02",
+      "office": "OS",
+      "code": "02",
+      "name": "Accr under M.C. No. 9",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": 3600.0
+    },
+    {
+      "id": "OS13",
+      "office": "OS",
+      "code": "13",
+      "name": "Amendment of CVR",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OS15",
+      "office": "OS",
+      "code": "15",
+      "name": "Amendment of Manning Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OS30",
+      "office": "OS",
+      "code": "30",
+      "name": "Amendment to Charter",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": 1200.0
+    },
+    {
+      "id": "OS33",
+      "office": "OS",
+      "code": "33",
+      "name": "Approval of Plan under BBC",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "621",
+      "fee": null
+    },
+    {
+      "id": "OS06",
+      "office": "OS",
+      "code": "06",
+      "name": "Authority to Export Vessel",
+      "uacsAccount": "40201010 02",
+      "oldAccount": "605",
+      "fee": 3000.0
+    },
+    {
+      "id": "OS22",
+      "office": "OS",
+      "code": "22",
+      "name": "Cargo Ship Safety Construction Cert (CSSCC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": 1200.0
+    },
+    {
+      "id": "OS23",
+      "office": "OS",
+      "code": "23",
+      "name": "Cargo Ship Safety Equipment Cert (CSSEC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": 1200.0
+    },
+    {
+      "id": "OS34",
+      "office": "OS",
+      "code": "34",
+      "name": "Certificate of Encumbrance",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OS12",
+      "office": "OS",
+      "code": "12",
+      "name": "Certificate of Vessel Registry (CVR)",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OS28",
+      "office": "OS",
+      "code": "28",
+      "name": "Certification",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": 120.0
+    },
+    {
+      "id": "OS09",
+      "office": "OS",
+      "code": "09",
+      "name": "Change of Address",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "OS10",
+      "office": "OS",
+      "code": "10",
+      "name": "Change of List of Officers",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "OS08",
+      "office": "OS",
+      "code": "08",
+      "name": "Change of Name/Reservation of Vessel Name",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "628",
+      "fee": 360.0
+    },
+    {
+      "id": "OS35",
+      "office": "OS",
+      "code": "35",
+      "name": "Civil Liability Certificate (CLC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OS40",
+      "office": "OS",
+      "code": "40",
+      "name": "Continuous Synopsis Record",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": 1200.0
+    },
+    {
+      "id": "OS18",
+      "office": "OS",
+      "code": "18",
+      "name": "Deletion of Philippine Registry",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OS27",
+      "office": "OS",
+      "code": "27",
+      "name": "Dispensation Permit",
+      "uacsAccount": "40201010 02",
+      "oldAccount": "605",
+      "fee": 1200.0
+    },
+    {
+      "id": "OS96",
+      "office": "OS",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "40104010 00",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "OS26",
+      "office": "OS",
+      "code": "26",
+      "name": "Employment of Expat Officer/Supernumerary",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "OS17",
+      "office": "OS",
+      "code": "17",
+      "name": "Exemption Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OS31",
+      "office": "OS",
+      "code": "31",
+      "name": "Expedite Fee",
+      "uacsAccount": "",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "OS98",
+      "office": "OS",
+      "code": "98",
+      "name": "Fines and Penalties",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "OS05",
+      "office": "OS",
+      "code": "05",
+      "name": "Impt/Renewal of Vessel, Spare Parts & Mar Eng",
+      "uacsAccount": "40201010 01",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "OS11",
+      "office": "OS",
+      "code": "11",
+      "name": "Indorsements",
+      "uacsAccount": "40201040 03",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "OS21",
+      "office": "OS",
+      "code": "21",
+      "name": "IntlTonnage Meas Cert",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": 315.0
+    },
+    {
+      "id": "OS36",
+      "office": "OS",
+      "code": "36",
+      "name": "Letter Authorization to Class",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "608",
+      "fee": 1000.0
+    },
+    {
+      "id": "OS07",
+      "office": "OS",
+      "code": "07",
+      "name": "Local Sale of Vessel",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "OS37",
+      "office": "OS",
+      "code": "37",
+      "name": "MARINA Year Book",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "OS14",
+      "office": "OS",
+      "code": "14",
+      "name": "Manning Certificate (MC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OS99",
+      "office": "OS",
+      "code": "99",
+      "name": "Other Payment/Additional Payment",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "OS39",
+      "office": "OS",
+      "code": "39",
+      "name": "Passenger Ship Safety Certificate (PSSC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": 1200.0
+    },
+    {
+      "id": "OS19",
+      "office": "OS",
+      "code": "19",
+      "name": "Re-Deletion from Philippine Registry",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OS25",
+      "office": "OS",
+      "code": "25",
+      "name": "Reg of Eng & Deck Logbook/Rollbook & Other Books",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": 250.0
+    },
+    {
+      "id": "OS38",
+      "office": "OS",
+      "code": "38",
+      "name": "SOLAS Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OS24",
+      "office": "OS",
+      "code": "24",
+      "name": "Special Manning Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OS32",
+      "office": "OS",
+      "code": "32",
+      "name": "Special Permit",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "OS97",
+      "office": "OS",
+      "code": "97",
+      "name": "Surcharge",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": 1000.0
+    },
+    {
+      "id": "OS20",
+      "office": "OS",
+      "code": "20",
+      "name": "Transcript of Registry",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OS29",
+      "office": "OS",
+      "code": "29",
+      "name": "Vessel Acq thru BB Chartering",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": 18720.0
+    },
+    {
+      "id": "OS04",
+      "office": "OS",
+      "code": "04",
+      "name": "Vessel Acq thru Importation",
+      "uacsAccount": "40201010 01",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "OSXX",
+      "office": "OS",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "OT01",
+      "office": "OT",
+      "code": "01",
+      "name": "Certification",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OT02",
+      "office": "OT",
+      "code": "02",
+      "name": "Certified True Copy",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OT05",
+      "office": "OT",
+      "code": "05",
+      "name": "Diskette Copy of Database (MISO)",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OT98",
+      "office": "OT",
+      "code": "98",
+      "name": "Fines and Penalties",
+      "uacsAccount": "",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "OT07",
+      "office": "OT",
+      "code": "07",
+      "name": "Income from PCG CGS Manila (CI, ICI)",
+      "uacsAccount": "",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "OT08",
+      "office": "OT",
+      "code": "08",
+      "name": "Income from PCG CGS Manila (CN)",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "OT06",
+      "office": "OT",
+      "code": "06",
+      "name": "Income from PCG CGS Manila (MBOL, PO)",
+      "uacsAccount": "",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "OT99",
+      "office": "OT",
+      "code": "99",
+      "name": "Other Payment / Additional Payment",
+      "uacsAccount": "",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "OT97",
+      "office": "OT",
+      "code": "97",
+      "name": "Surcharge",
+      "uacsAccount": "",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "OT04",
+      "office": "OT",
+      "code": "04",
+      "name": "Vessel Name Clearance",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "OT03",
+      "office": "OT",
+      "code": "03",
+      "name": "Xerox",
+      "uacsAccount": "",
+      "oldAccount": "678",
+      "fee": null
+    },
+    {
+      "id": "OTXX",
+      "office": "OT",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "SR17",
+      "office": "SR",
+      "code": "17",
+      "name": "Accr of Marine Surveying Company",
+      "uacsAccount": "40201110 01",
+      "oldAccount": "606",
+      "fee": 6000.0
+    },
+    {
+      "id": "SR05",
+      "office": "SR",
+      "code": "05",
+      "name": "Admeasurement/Re-Admeasurement Fee",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR01",
+      "office": "SR",
+      "code": "01",
+      "name": "Annual Shipyard Inspection Fee",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "SR24",
+      "office": "SR",
+      "code": "24",
+      "name": "Appointment as Loadline Assignor",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR22",
+      "office": "SR",
+      "code": "22",
+      "name": "Approval as Inclining Experiment & Stability Calc",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR06",
+      "office": "SR",
+      "code": "06",
+      "name": "Approval of Vessel Plans",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR04",
+      "office": "SR",
+      "code": "04",
+      "name": "Auth to Acquire Vess Thru Local Construction",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "SR09",
+      "office": "SR",
+      "code": "09",
+      "name": "Authority to Import",
+      "uacsAccount": "40201010 01",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "SR33",
+      "office": "SR",
+      "code": "33",
+      "name": "Business License Plate",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": 500.0
+    },
+    {
+      "id": "SR11",
+      "office": "SR",
+      "code": "11",
+      "name": "Cert of Ownership/Cert of Vessel Registry",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "SR12",
+      "office": "SR",
+      "code": "12",
+      "name": "Certification",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "SR26",
+      "office": "SR",
+      "code": "26",
+      "name": "Civil Liability Certificate (CLC)",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "SR27",
+      "office": "SR",
+      "code": "27",
+      "name": "Construction Cert under PD 1059",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "SR96",
+      "office": "SR",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "40104010 00",
+      "oldAccount": "553",
+      "fee": 15.0
+    },
+    {
+      "id": "SR03",
+      "office": "SR",
+      "code": "03",
+      "name": "Exemption from PD 1221 Fee",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "SR08",
+      "office": "SR",
+      "code": "08",
+      "name": "Exportation",
+      "uacsAccount": "40201010 02",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "SR98",
+      "office": "SR",
+      "code": "98",
+      "name": "Fines and Penalties",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "SR20",
+      "office": "SR",
+      "code": "20",
+      "name": "Indorsement of Loadline/Stability Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR30",
+      "office": "SR",
+      "code": "30",
+      "name": "Inspection Fee",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "SR29",
+      "office": "SR",
+      "code": "29",
+      "name": "Iss/Re-iss of Tonnage Meas Cert",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "SR07",
+      "office": "SR",
+      "code": "07",
+      "name": "Lay-up of Vessel",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR31",
+      "office": "SR",
+      "code": "31",
+      "name": "Letter / Indorsement to Class",
+      "uacsAccount": "40201040 03",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "SR16",
+      "office": "SR",
+      "code": "16",
+      "name": "License Fee - Issuance",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "SR15",
+      "office": "SR",
+      "code": "15",
+      "name": "License Fee - Renewal",
+      "uacsAccount": "40201060 00",
+      "oldAccount": "603",
+      "fee": null
+    },
+    {
+      "id": "SR23",
+      "office": "SR",
+      "code": "23",
+      "name": "Loadline Fee",
+      "uacsAccount": "40201130 07",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR18",
+      "office": "SR",
+      "code": "18",
+      "name": "Manning Certificate",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "SR99",
+      "office": "SR",
+      "code": "99",
+      "name": "Other Payment / Additional Payment",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "608",
+      "fee": null
+    },
+    {
+      "id": "SR10",
+      "office": "SR",
+      "code": "10",
+      "name": "Pro-poor Vessel Fees",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "SR25",
+      "office": "SR",
+      "code": "25",
+      "name": "Registration of Logbook",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "SR21",
+      "office": "SR",
+      "code": "21",
+      "name": "Renewal of Cert of Stability & Inclining Expt",
+      "uacsAccount": "40201040 02",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR14",
+      "office": "SR",
+      "code": "14",
+      "name": "Reservation of Vessel Name",
+      "uacsAccount": "40201020 00",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR13",
+      "office": "SR",
+      "code": "13",
+      "name": "Special Permit",
+      "uacsAccount": "40201010 99",
+      "oldAccount": "605",
+      "fee": null
+    },
+    {
+      "id": "SR19",
+      "office": "SR",
+      "code": "19",
+      "name": "Supervision Fee-Inclining Expt & Approval of Stabi",
+      "uacsAccount": "40201990 99",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "SR97",
+      "office": "SR",
+      "code": "97",
+      "name": "Surcharge",
+      "uacsAccount": "40201140 00",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "SR28",
+      "office": "SR",
+      "code": "28",
+      "name": "Survey Inspection Cert under PD 1059",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "SR02",
+      "office": "SR",
+      "code": "02",
+      "name": "Survey and Inspection Fees of Vessels",
+      "uacsAccount": "40201100 00",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "SR32",
+      "office": "SR",
+      "code": "32",
+      "name": "Tax Exemption under 9295",
+      "uacsAccount": "40301040 01",
+      "oldAccount": "621",
+      "fee": null
+    },
+    {
+      "id": "SRXX",
+      "office": "SR",
+      "code": "XX",
+      "name": "xxx  CANCELLED  xxx",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "MI04",
+      "office": "MI",
+      "code": "04",
+      "name": "Certification",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "MD55",
+      "office": "MD",
+      "code": "55",
+      "name": "Pro-Poor  (MBST and SIB)",
+      "uacsAccount": "",
+      "oldAccount": "621",
+      "fee": null
+    },
+    {
+      "id": "ST01",
+      "office": "ST",
+      "code": "01",
+      "name": "Certificate of Proficiency (COP)",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": 170.0
+    },
+    {
+      "id": "ST02",
+      "office": "ST",
+      "code": "02",
+      "name": "Revalidation / Renewal of COP",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST61",
+      "office": "ST",
+      "code": "61",
+      "name": "Reprinting of COP",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST62",
+      "office": "ST",
+      "code": "62",
+      "name": "Certificate of Proficiency (COP) on Watchkeeping",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST63",
+      "office": "ST",
+      "code": "63",
+      "name": "Revalidation / Renewal of COP on Watchkeeping",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST64",
+      "office": "ST",
+      "code": "64",
+      "name": "Reprinting of COP on Watchkeeping",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST07",
+      "office": "ST",
+      "code": "07",
+      "name": "Expedite COP",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST09",
+      "office": "ST",
+      "code": "09",
+      "name": "Training Course Accr - Filing Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST10",
+      "office": "ST",
+      "code": "10",
+      "name": "Training Course Accr - Inspection Fee",
+      "uacsAccount": "",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "ST11",
+      "office": "ST",
+      "code": "11",
+      "name": "Training Course Accr  -Inspection Fee (Distance)",
+      "uacsAccount": "",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "ST12",
+      "office": "ST",
+      "code": "12",
+      "name": "Training Course Accr - Re-Inspection Fee",
+      "uacsAccount": "",
+      "oldAccount": "617",
+      "fee": null
+    },
+    {
+      "id": "ST08",
+      "office": "ST",
+      "code": "08",
+      "name": "Authentication / Certified True Copy (CTC)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "ST13",
+      "office": "ST",
+      "code": "13",
+      "name": "BT Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST14",
+      "office": "ST",
+      "code": "14",
+      "name": "PSCRB Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST15",
+      "office": "ST",
+      "code": "15",
+      "name": "PFRB Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST16",
+      "office": "ST",
+      "code": "16",
+      "name": "ATFF  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST17",
+      "office": "ST",
+      "code": "17",
+      "name": "MEFA Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST18",
+      "office": "ST",
+      "code": "18",
+      "name": "MECA  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST19",
+      "office": "ST",
+      "code": "19",
+      "name": "GTF  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST20",
+      "office": "ST",
+      "code": "20",
+      "name": "SBFF Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST21",
+      "office": "ST",
+      "code": "21",
+      "name": "STOT  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST22",
+      "office": "ST",
+      "code": "22",
+      "name": "STCT  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST23",
+      "office": "ST",
+      "code": "23",
+      "name": "STLGT Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST24",
+      "office": "ST",
+      "code": "24",
+      "name": "DWK  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST25",
+      "office": "ST",
+      "code": "25",
+      "name": "EWK Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST26",
+      "office": "ST",
+      "code": "26",
+      "name": "ROP Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST27",
+      "office": "ST",
+      "code": "27",
+      "name": "ARPA Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST28",
+      "office": "ST",
+      "code": "28",
+      "name": "RCS Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST29",
+      "office": "ST",
+      "code": "29",
+      "name": "CROWD  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST30",
+      "office": "ST",
+      "code": "30",
+      "name": "CRISIS  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST31",
+      "office": "ST",
+      "code": "31",
+      "name": "MARPOL  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST32",
+      "office": "ST",
+      "code": "32",
+      "name": "CHCC Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST33",
+      "office": "ST",
+      "code": "33",
+      "name": "CBHS Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST34",
+      "office": "ST",
+      "code": "34",
+      "name": "SSBT Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST35",
+      "office": "ST",
+      "code": "35",
+      "name": "HAZMAT Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST36",
+      "office": "ST",
+      "code": "36",
+      "name": "PADAMS Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST37",
+      "office": "ST",
+      "code": "37",
+      "name": "ERS  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST38",
+      "office": "ST",
+      "code": "38",
+      "name": "GOC/GMDSS Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST39",
+      "office": "ST",
+      "code": "39",
+      "name": "ECDIS Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST40",
+      "office": "ST",
+      "code": "40",
+      "name": "MLC (DECK) Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST41",
+      "office": "ST",
+      "code": "41",
+      "name": "MLC (ENGINE) Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST42",
+      "office": "ST",
+      "code": "42",
+      "name": "SSO Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST43",
+      "office": "ST",
+      "code": "43",
+      "name": "SDSDSAT  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST44",
+      "office": "ST",
+      "code": "44",
+      "name": "New Course 1  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST45",
+      "office": "ST",
+      "code": "45",
+      "name": "New Course 2  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST46",
+      "office": "ST",
+      "code": "46",
+      "name": "New Course 3  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST47",
+      "office": "ST",
+      "code": "47",
+      "name": "New Course 4  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST48",
+      "office": "ST",
+      "code": "48",
+      "name": "New Course 5  Accreditation Fee",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST49",
+      "office": "ST",
+      "code": "49",
+      "name": "Instructor/Assessor Accr- Applic & Exam Fee",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "ST50",
+      "office": "ST",
+      "code": "50",
+      "name": "Instructor/Assessor Accr - Accreditation & ID",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST51",
+      "office": "ST",
+      "code": "51",
+      "name": "Instructor & Assessor Accr - Accreditation & ID",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST52",
+      "office": "ST",
+      "code": "52",
+      "name": "Instructor/Assessor Accr - ID Replacement",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST53",
+      "office": "ST",
+      "code": "53",
+      "name": "Instructor/Assessor Accr - Surcharge",
+      "uacsAccount": "",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "ST54",
+      "office": "ST",
+      "code": "54",
+      "name": "Liaison Officer Accr - Accreditation & ID",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST55",
+      "office": "ST",
+      "code": "55",
+      "name": "Liaison Officer Accr - ID Replacement",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST56",
+      "office": "ST",
+      "code": "56",
+      "name": "Liaison Officer Accr - ID Surcharge",
+      "uacsAccount": "",
+      "oldAccount": "609",
+      "fee": null
+    },
+    {
+      "id": "ST57",
+      "office": "ST",
+      "code": "57",
+      "name": "Certification/Clearance (Legal Division)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "ST58",
+      "office": "ST",
+      "code": "58",
+      "name": "Certification (Accreditation Division)",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "ST59",
+      "office": "ST",
+      "code": "59",
+      "name": "Certification - Others",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "ST60",
+      "office": "ST",
+      "code": "60",
+      "name": "Fines and Penalties",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": null
+    },
+    {
+      "id": "ST03",
+      "office": "ST",
+      "code": "03",
+      "name": "Accreditation/Filing Fee",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST04",
+      "office": "ST",
+      "code": "04",
+      "name": "Inspection Fee",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST05",
+      "office": "ST",
+      "code": "05",
+      "name": "Reinspection Fee",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "ST06",
+      "office": "ST",
+      "code": "06",
+      "name": "Other Payment",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": null
+    },
+    {
+      "id": "STXX",
+      "office": "ST",
+      "code": "XX",
+      "name": "Cancelled",
+      "uacsAccount": "",
+      "oldAccount": "",
+      "fee": null
+    },
+    {
+      "id": "ST65",
+      "office": "ST",
+      "code": "65",
+      "name": "Computerized Re-sit Examination",
+      "uacsAccount": "",
+      "oldAccount": "628",
+      "fee": 1000.0
+    },
+    {
+      "id": "ST66",
+      "office": "ST",
+      "code": "66",
+      "name": "STCW Certificate of Endorsement (5 years validity)",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": 970.0
+    },
+    {
+      "id": "ST67",
+      "office": "ST",
+      "code": "67",
+      "name": "STCW Certificate of Competency (5 years validity(",
+      "uacsAccount": "",
+      "oldAccount": "613",
+      "fee": 970.0
+    },
+    {
+      "id": "ST90",
+      "office": "ST",
+      "code": "90",
+      "name": "Pro-Poor MBST",
+      "uacsAccount": "",
+      "oldAccount": "621",
+      "fee": null
+    },
+    {
+      "id": "ST91",
+      "office": "ST",
+      "code": "91",
+      "name": "Pro-poor Vessel Fees",
+      "uacsAccount": "",
+      "oldAccount": "606",
+      "fee": null
+    },
+    {
+      "id": "ST96",
+      "office": "ST",
+      "code": "96",
+      "name": "Documentary Stamp",
+      "uacsAccount": "",
+      "oldAccount": "553",
+      "fee": 30.0
+    },
+    {
+      "id": "MD62",
+      "office": "MD",
+      "code": "62",
+      "name": "Seafarer's Identity Document (SID)",
+      "uacsAccount": "",
+      "oldAccount": "621",
+      "fee": 600.0
+    },
+    {
+      "id": "MS86",
+      "office": "MS",
+      "code": "86",
+      "name": "Indorsements",
+      "uacsAccount": "40201040 03",
+      "oldAccount": "608",
+      "fee": 900.0
+    },
+    {
+      "id": "MS87",
+      "office": "MS",
+      "code": "87",
+      "name": "Oil Pollution Management Fund (OPMF)",
+      "uacsAccount": "20401020 00",
+      "oldAccount": "204",
+      "fee": null
+    }
+  ],
+  "applicationTypes": [
+    {
+      "no": 1,
+      "desc": "Vessel Acquisition thru Importation",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 2,
+      "desc": "Vessel Acquisition thru Bareboat Chartering",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 3,
+      "desc": "Vessel Acquisition thru Local Charter",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 4,
+      "desc": "Vessel Acquisition thru Lease Irrevocable Purchase (LIP)",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 5,
+      "desc": "Pre-Termination of BBC Contract",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 6,
+      "desc": "Amendment to BBC Agreement",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 7,
+      "desc": "Permanent Conversion of Vessels Trading Status from Overseas to Domestic",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 8,
+      "desc": "Authority to Sell Imported Vessel (Local Sale)/Local Purchase",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 9,
+      "desc": "Importation /Renewal of Vessel, Spare Parts and Marine Engines",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 10,
+      "desc": "Extension of validity to import / BBC / LP Contract",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 11,
+      "desc": "Acrreditation under MC No. 9",
+      "office": "DS",
+      "acct": 606
+    },
+    {
+      "no": 12,
+      "desc": "Accreditation / Renewal under MC No. 79/79-A",
+      "office": "DS",
+      "acct": 606
+    },
+    {
+      "no": 13,
+      "desc": "Re-issuance of Accreditation",
+      "office": "DS",
+      "acct": 606
+    },
+    {
+      "no": 14,
+      "desc": "Indorsements",
+      "office": "DS",
+      "acct": 608
+    },
+    {
+      "no": 15,
+      "desc": "Request for Transfer of Rights",
+      "office": "DS",
+      "acct": 608
+    },
+    {
+      "no": 16,
+      "desc": "Special Permit for Foreign-Owned/Registered Vessel & PhiliOverseas Vessel in the Domestic Trade",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 17,
+      "desc": "Amendment to Special Permit",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 18,
+      "desc": "Civil Liability Certificate (CLC)",
+      "office": "DS",
+      "acct": 613
+    },
+    {
+      "no": 19,
+      "desc": "Certificate of Inspection",
+      "office": "DS",
+      "acct": 613
+    },
+    {
+      "no": 20,
+      "desc": "Annual Report Forms",
+      "office": "DS",
+      "acct": 678
+    },
+    {
+      "no": 21,
+      "desc": "Certification",
+      "office": "DS",
+      "acct": 613
+    },
+    {
+      "no": 22,
+      "desc": "Exportation",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 23,
+      "desc": "Exemption Permit",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 24,
+      "desc": "Supernumerary",
+      "office": "DS",
+      "acct": 605
+    },
+    {
+      "no": 25,
+      "desc": "Supervision Fees",
+      "office": "DS",
+      "acct": 628
+    },
+    {
+      "no": 26,
+      "desc": "PSRS",
+      "office": "DS",
+      "acct": 628
+    },
+    {
+      "no": 27,
+      "desc": "Company Registration",
+      "office": "DS",
+      "acct": 606
+    },
+    {
+      "no": 28,
+      "desc": "Surcharge",
+      "office": "DS",
+      "acct": 609
+    },
+    {
+      "no": 29,
+      "desc": "Fines and Penalties",
+      "office": "DS",
+      "acct": 609
+    },
+    {
+      "no": 30,
+      "desc": "Other Payment / Additional Payment",
+      "office": "DS",
+      "acct": 609
+    },
+    {
+      "no": 1,
+      "desc": "Accreditation of Overseas Shipping Companies under MC 33-A, s. 1990",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 2,
+      "desc": "Accreditation under M.C. No. 9",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 3,
+      "desc": "Accreditation under M.C. No. 181",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 4,
+      "desc": "Vessel Acquisition thru Importation",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 5,
+      "desc": "Importation / Renewal of Vessel, Spare Parts and Marina Engines",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 6,
+      "desc": "Authority to Export Vessel",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 7,
+      "desc": "Local Sale of Vessel",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 8,
+      "desc": "Change of Name / Reservation of Vessel Name",
+      "office": "OS",
+      "acct": 628
+    },
+    {
+      "no": 9,
+      "desc": "Change of Address",
+      "office": "OS",
+      "acct": 628
+    },
+    {
+      "no": 10,
+      "desc": "Change of List of Officers",
+      "office": "OS",
+      "acct": 628
+    },
+    {
+      "no": 11,
+      "desc": "Indorsements",
+      "office": "OS",
+      "acct": 628
+    },
+    {
+      "no": 12,
+      "desc": "Certificate of Vessel Registry (CVR)",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 13,
+      "desc": "Amendment of Certificate of Vessel Registry (CVR)",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 14,
+      "desc": "Manning Certificate (MC)",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 15,
+      "desc": "Amendment of Manning Certificate",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 16,
+      "desc": "",
+      "office": "OS",
+      "acct": null
+    },
+    {
+      "no": 17,
+      "desc": "Exemption Certificate",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 18,
+      "desc": "Deletion of Philippine Registry",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 19,
+      "desc": "Re-Deletion from Philippine Registry",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 20,
+      "desc": "Transcript of Registry",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 21,
+      "desc": "International Tonnage Measurement Certificate",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 22,
+      "desc": "Cargo Ship Safety Construction Certificate (CSSCC)",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 23,
+      "desc": "Cargo Ship Safety Equipment Certificate (CSSEC)",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 24,
+      "desc": "Special Manning Certificate",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 25,
+      "desc": "Registration of Engine and Deck Logbook/Rollbook and Other Books",
+      "office": "OS",
+      "acct": 606
+    },
+    {
+      "no": 26,
+      "desc": "Employment of Expatriate Officer/Supernumerary",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 27,
+      "desc": "Dispensation Permit",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 28,
+      "desc": "Certification",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 29,
+      "desc": "Vessel Acquisition thru Bareboat Chartering",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 30,
+      "desc": "Amendment to Charter",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 31,
+      "desc": "Expedite Fee",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 32,
+      "desc": "Special Permit",
+      "office": "OS",
+      "acct": 605
+    },
+    {
+      "no": 33,
+      "desc": "Approval of Plan under BBC",
+      "office": "OS",
+      "acct": 621
+    },
+    {
+      "no": 34,
+      "desc": "Certificate of Encumbrance",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 35,
+      "desc": "Civil Liability Certificate (CLC)",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 36,
+      "desc": "Letter Authorization to Class",
+      "office": "OS",
+      "acct": 628
+    },
+    {
+      "no": 37,
+      "desc": "MARINA Year Book",
+      "office": "OS",
+      "acct": 678
+    },
+    {
+      "no": 38,
+      "desc": "SOLAS Certificate",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 39,
+      "desc": "Passenger Ship Safety Certificate",
+      "office": "OS",
+      "acct": 613
+    },
+    {
+      "no": 40,
+      "desc": "Additional Fee / Other Payment",
+      "office": "OS",
+      "acct": 608
+    },
+    {
+      "no": 41,
+      "desc": "Surcharge",
+      "office": "OS",
+      "acct": 609
+    },
+    {
+      "no": 42,
+      "desc": "Fines and Penalties",
+      "office": "OS",
+      "acct": 609
+    },
+    {
+      "no": 43,
+      "desc": "Other Payment / Additional Payment",
+      "office": "OS",
+      "acct": 609
+    },
+    {
+      "no": 1,
+      "desc": "Authentication / QDC",
+      "office": "MD",
+      "acct": 628
+    },
+    {
+      "no": 2,
+      "desc": "Issuance of SIRB (Overseas and Domestic)",
+      "office": "MD",
+      "acct": 621
+    },
+    {
+      "no": 3,
+      "desc": "Major / Minor Patron and BC / MDM Exam",
+      "office": "MD",
+      "acct": 628
+    },
+    {
+      "no": 4,
+      "desc": "Major / Minor Patron and BC / MDM License Fee",
+      "office": "MD",
+      "acct": 603
+    },
+    {
+      "no": 5,
+      "desc": "Harbor Pilot (MHRDO) Exam",
+      "office": "MD",
+      "acct": 628
+    },
+    {
+      "no": 6,
+      "desc": "Harbor Pilot (MHRDO) License Fee",
+      "office": "MD",
+      "acct": 603
+    },
+    {
+      "no": 7,
+      "desc": "Accreditation Fee (Maritime Schools)",
+      "office": "MD",
+      "acct": 606
+    },
+    {
+      "no": 8,
+      "desc": "Inspection Fee (Maritime Schools)",
+      "office": "MD",
+      "acct": 617
+    },
+    {
+      "no": 9,
+      "desc": "Filing Fee (Maritime Schools)",
+      "office": "MD",
+      "acct": 606
+    },
+    {
+      "no": 10,
+      "desc": "MC Book / Year Book",
+      "office": "MD",
+      "acct": 678
+    },
+    {
+      "no": 11,
+      "desc": "Apprenticeship Logbook (MHRDO)",
+      "office": "MD",
+      "acct": 628
+    },
+    {
+      "no": 12,
+      "desc": "Certification",
+      "office": "MD",
+      "acct": 613
+    },
+    {
+      "no": 13,
+      "desc": "Fines and Penalties",
+      "office": "MD",
+      "acct": 609
+    },
+    {
+      "no": 14,
+      "desc": "Other Payment / Additional Payment",
+      "office": "MD",
+      "acct": 609
+    },
+    {
+      "no": 1,
+      "desc": "Annual Shipyard Inspection Fee",
+      "office": "SR",
+      "acct": 617
+    },
+    {
+      "no": 2,
+      "desc": "Survey and Inspection Fees of Vessels",
+      "office": "SR",
+      "acct": 617
+    },
+    {
+      "no": 3,
+      "desc": "Exemption from PD 1221 Fee",
+      "office": "SR",
+      "acct": 605
+    },
+    {
+      "no": 4,
+      "desc": "Authority to Acquire Vessel Thru Local Construction",
+      "office": "SR",
+      "acct": 605
+    },
+    {
+      "no": 5,
+      "desc": "Admeasurement / Re-Admeasurement Fee",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 6,
+      "desc": "Approval of Vessel Plans",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 7,
+      "desc": "Lay-up of Vessel",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 8,
+      "desc": "Exportation",
+      "office": "SR",
+      "acct": 605
+    },
+    {
+      "no": 9,
+      "desc": "Authority to Import",
+      "office": "SR",
+      "acct": 605
+    },
+    {
+      "no": 10,
+      "desc": "Pro-poor Vessel Fees",
+      "office": "SR",
+      "acct": 606
+    },
+    {
+      "no": 11,
+      "desc": "Certificate of Ownership / Certificate of Vessel Registry",
+      "office": "SR",
+      "acct": 606
+    },
+    {
+      "no": 12,
+      "desc": "Certification",
+      "office": "SR",
+      "acct": 606
+    },
+    {
+      "no": 13,
+      "desc": "Special Permit",
+      "office": "SR",
+      "acct": 605
+    },
+    {
+      "no": 14,
+      "desc": "Reservation of Vessel Name",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 15,
+      "desc": "License Fee - Renewal",
+      "office": "SR",
+      "acct": 603
+    },
+    {
+      "no": 16,
+      "desc": "License Fee - Issuance",
+      "office": "SR",
+      "acct": 603
+    },
+    {
+      "no": 17,
+      "desc": "Accreditation of Marine Surveying Company",
+      "office": "SR",
+      "acct": 606
+    },
+    {
+      "no": 18,
+      "desc": "Manning Certificate",
+      "office": "SR",
+      "acct": 613
+    },
+    {
+      "no": 19,
+      "desc": "Supervision Fee for Inclining Experiment and Approval of Stability Calculation",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 20,
+      "desc": "Indorsement of Loadline / Stability Certificate",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 21,
+      "desc": "Renewal of Certificate of Stability & Inclining Experiment",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 22,
+      "desc": "Approval as Inclining Experiment and Stability Calculation",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 23,
+      "desc": "Loadline Fee",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 24,
+      "desc": "Appointment as Loadline Assignor",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 25,
+      "desc": "Registration of Logbook",
+      "office": "SR",
+      "acct": 606
+    },
+    {
+      "no": 26,
+      "desc": "Civil Liability Certificate (CLC)",
+      "office": "SR",
+      "acct": 613
+    },
+    {
+      "no": 27,
+      "desc": "Construction Certificate under PD 1059",
+      "office": "SR",
+      "acct": 613
+    },
+    {
+      "no": 28,
+      "desc": "Survey Inspection Certificate under PD 1059",
+      "office": "SR",
+      "acct": 613
+    },
+    {
+      "no": 29,
+      "desc": "Issuance / Re-issuance of Tonnage Measurement Certificate (ITC)",
+      "office": "SR",
+      "acct": 613
+    },
+    {
+      "no": 30,
+      "desc": "Inspection Fee",
+      "office": "SR",
+      "acct": 617
+    },
+    {
+      "no": 31,
+      "desc": "Letter / Indorsement to Class",
+      "office": "SR",
+      "acct": 628
+    },
+    {
+      "no": 32,
+      "desc": "Certification",
+      "office": "SR",
+      "acct": 609
+    },
+    {
+      "no": 33,
+      "desc": "Other Fees / Additional Fee",
+      "office": "SR",
+      "acct": 609
+    },
+    {
+      "no": 34,
+      "desc": "Surcharge",
+      "office": "SR",
+      "acct": 609
+    },
+    {
+      "no": 35,
+      "desc": "Fines and Penalties",
+      "office": "SR",
+      "acct": 609
+    },
+    {
+      "no": 36,
+      "desc": "Other Payment / Additional Payment",
+      "office": "SR",
+      "acct": 609
+    },
+    {
+      "no": 1,
+      "desc": "Indorsements",
+      "office": "ML",
+      "acct": 628
+    },
+    {
+      "no": 2,
+      "desc": "Accreditation of Liaison Officers (LO's)",
+      "office": "ML",
+      "acct": 628
+    },
+    {
+      "no": 3,
+      "desc": "MC Book",
+      "office": "ML",
+      "acct": 678
+    },
+    {
+      "no": 4,
+      "desc": "Certification",
+      "office": "ML",
+      "acct": 613
+    },
+    {
+      "no": 5,
+      "desc": "Fines and Penalties (SIRB)",
+      "office": "ML",
+      "acct": 629
+    },
+    {
+      "no": 6,
+      "desc": "Fines and Penalties (Others)",
+      "office": "ML",
+      "acct": 609
+    },
+    {
+      "no": 7,
+      "desc": "Other Payment / Additional Payment",
+      "office": "ML",
+      "acct": 609
+    },
+    {
+      "no": 1,
+      "desc": "New / Renewal of Certificate of Public Convenience (CPC)",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 2,
+      "desc": "CPC Exemption",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 3,
+      "desc": "Amendment of CPC (Existing CPC/Pending Application)",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 4,
+      "desc": "CPC Extension",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 5,
+      "desc": "Provisional Authority",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 6,
+      "desc": "Extension of Provisional Authority",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 7,
+      "desc": "Renewal of Provisional Authority",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 8,
+      "desc": "Special Permit",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 9,
+      "desc": "Extension of Special Permit",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 10,
+      "desc": "Special Permit Renewal",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 11,
+      "desc": "Pro-poor",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 12,
+      "desc": "Change of Company / Vessel Name",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 13,
+      "desc": "Petitions",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 14,
+      "desc": "Complaint / Opposition",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 15,
+      "desc": "Re-issuance of Notice of Hearing (NOH) for Publication / Republication",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 16,
+      "desc": "Motions",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 17,
+      "desc": "Expedite Fee",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 18,
+      "desc": "Certification",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 19,
+      "desc": "Upward Adjustment of Rates",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 20,
+      "desc": "Supervision Fee",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 21,
+      "desc": "Deregulated Rates",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 22,
+      "desc": "Sale and Transfer",
+      "office": "FO",
+      "acct": 603
+    },
+    {
+      "no": 23,
+      "desc": "Surcharge",
+      "office": "FO",
+      "acct": 609
+    },
+    {
+      "no": 24,
+      "desc": "Other Charges",
+      "office": "FO",
+      "acct": 628
+    },
+    {
+      "no": 25,
+      "desc": "Fines and Penalties",
+      "office": "FO",
+      "acct": 609
+    },
+    {
+      "no": 26,
+      "desc": "Other Payment / Additional Payment",
+      "office": "FO",
+      "acct": 609
+    },
+    {
+      "no": 1,
+      "desc": "Survey / Inspection Fee of Vessel (SIF)",
+      "office": "MS",
+      "acct": 617
+    },
+    {
+      "no": 2,
+      "desc": "Certificate of Vessel Registry (CVR)",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 3,
+      "desc": "Certificate of Ownership (CO)",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 4,
+      "desc": "Reissuance of CO/CVR",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 5,
+      "desc": "Notation of Transfer of Records and/or Encumbrances",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 6,
+      "desc": "Special Permit to Navigate / for Non-Paying Passengers / To Tow / To Operate",
+      "office": "MS",
+      "acct": 605
+    },
+    {
+      "no": 7,
+      "desc": "Exemption Permit",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 8,
+      "desc": "Accreditation of Underwater Surveying Companies",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 9,
+      "desc": "Certificate of Deletion from Philippine Registry",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 10,
+      "desc": "Certificate of Inspection / SCI / Short International Voyage (SIV)",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 11,
+      "desc": "Interim Certificate of Inspection",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 12,
+      "desc": "Manning Certificate",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 13,
+      "desc": "Special Manning Certificate",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 14,
+      "desc": "Inspection Fees (IF)",
+      "office": "MS",
+      "acct": 617
+    },
+    {
+      "no": 15,
+      "desc": "Indorsement of Loadline",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 16,
+      "desc": "Authorization / Letter to Class Society",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 17,
+      "desc": "Deed of Sale",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 18,
+      "desc": "Builders and Construction Certificate",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 19,
+      "desc": "Change of Engine",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 20,
+      "desc": "Change of Homeport",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 21,
+      "desc": "Change of Service",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 22,
+      "desc": "Change of Vessel Name / Reservation",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 23,
+      "desc": "Change of Ownership",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 24,
+      "desc": "Change Officers",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 25,
+      "desc": "Change of Trading Status",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 26,
+      "desc": "Change of Company Name",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 27,
+      "desc": "GRT",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 28,
+      "desc": "Liens and Encumbrances",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 29,
+      "desc": "Certificate of Non-Encumbrances",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 30,
+      "desc": "CSSCC",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 31,
+      "desc": "CSSEC",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 32,
+      "desc": "Bucus Release Certificate",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 33,
+      "desc": "Vessel Inspection for Bucus Release",
+      "office": "MS",
+      "acct": 617
+    },
+    {
+      "no": 34,
+      "desc": "Certification",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 35,
+      "desc": "Deed of Transfer",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 36,
+      "desc": "SPUO",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 37,
+      "desc": "Pleasure Yacht Registration",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 38,
+      "desc": "Customs Release",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 39,
+      "desc": "Energy Tax",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 40,
+      "desc": "Boat Captain / Boat Engineers",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 41,
+      "desc": "Renewal of Boat Captain / Engineers",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 42,
+      "desc": "ISM - Ship Audit",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 43,
+      "desc": "ISM - Company Audit",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 44,
+      "desc": "NSM - Ship Audit",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 45,
+      "desc": "NSM - Company Audit",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 46,
+      "desc": "NSM Certification Process",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 47,
+      "desc": "NSM Model Manual",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 48,
+      "desc": "Auditor's Fee",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 49,
+      "desc": "Document Review",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 50,
+      "desc": "Initial Visit",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 51,
+      "desc": "Air Ticket",
+      "office": "MS",
+      "acct": 628
+    },
+    {
+      "no": 52,
+      "desc": "General Documentation Fee",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 53,
+      "desc": "Registration of Chattel Mortgage",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 54,
+      "desc": "Cancellation / Release of Mortgage",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 55,
+      "desc": "Annotation of Chattel Mortgage",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 56,
+      "desc": "Deletion of Annotation of Mortgage",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 57,
+      "desc": "Cancellation of Notice of Levy",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 58,
+      "desc": "Amendment of Chattel Mortgage",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 59,
+      "desc": "Mortgage Hypothecation",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 60,
+      "desc": "Expedite",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 61,
+      "desc": "Deck / Engine Logbook",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 62,
+      "desc": "Accreditation Under MC 165",
+      "office": "MS",
+      "acct": 606
+    },
+    {
+      "no": 63,
+      "desc": "Dispensation Permit",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 64,
+      "desc": "Supernumerary",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 65,
+      "desc": "Bareboat Charter",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 66,
+      "desc": "Charter Parties and Instrument",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 67,
+      "desc": "Training Manual",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 68,
+      "desc": "Maintenance Plan",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 69,
+      "desc": "Annual Report",
+      "office": "MS",
+      "acct": 678
+    },
+    {
+      "no": 70,
+      "desc": "Fire Safety Operation Booklet",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 71,
+      "desc": "Affidavit of Loss",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 72,
+      "desc": "Surcharge",
+      "office": "MS",
+      "acct": 608
+    },
+    {
+      "no": 73,
+      "desc": "Fines and Penalties",
+      "office": "MS",
+      "acct": 609
+    },
+    {
+      "no": 74,
+      "desc": "Other Payment / Additional Payment",
+      "office": "MS",
+      "acct": 609
+    },
+    {
+      "no": 1,
+      "desc": "Certification",
+      "office": "OT",
+      "acct": 613
+    },
+    {
+      "no": 2,
+      "desc": "Certified True Copy",
+      "office": "OT",
+      "acct": 613
+    },
+    {
+      "no": 3,
+      "desc": "Xerox",
+      "office": "OT",
+      "acct": 678
+    },
+    {
+      "no": 4,
+      "desc": "Vessel Name Clearance",
+      "office": "OT",
+      "acct": 613
+    },
+    {
+      "no": 5,
+      "desc": "Diskette Copy of Existing Database (MISO)",
+      "office": "OT",
+      "acct": 613
+    },
+    {
+      "no": 6,
+      "desc": "Income from PCG CGS Manila (MBOL, PO)",
+      "office": "OT",
+      "acct": 605
+    },
+    {
+      "no": 7,
+      "desc": "Income from PCG CGS Manila (CI, ICI)",
+      "office": "OT",
+      "acct": 617
+    },
+    {
+      "no": 8,
+      "desc": "Income from PCG CGS Manila (CN)",
+      "office": "OT",
+      "acct": 606
+    },
+    {
+      "no": 9,
+      "desc": "Surcharge",
+      "office": "OT",
+      "acct": 608
+    },
+    {
+      "no": 10,
+      "desc": "Fines and Penalties",
+      "office": "OT",
+      "acct": 609
+    },
+    {
+      "no": 11,
+      "desc": "Other Payment / Additional Payment",
+      "office": "OT",
+      "acct": 609
+    }
+  ],
+  "transmittals": [
+    {
+      "repNo": "04-01",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "01",
+      "collCode": "103",
+      "fundCode": "101",
+      "amount": 5000.0
+    },
+    {
+      "repNo": "04-01",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "01",
+      "collCode": "104",
+      "fundCode": "101",
+      "amount": 4545.0
+    },
+    {
+      "repNo": "04-01",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "01",
+      "collCode": "123",
+      "fundCode": "101",
+      "amount": 3000.0
+    },
+    {
+      "repNo": "04-01",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "01",
+      "collCode": "682",
+      "fundCode": "101",
+      "amount": 500.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "603",
+      "fundCode": "101",
+      "amount": 12600.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "605",
+      "fundCode": "101",
+      "amount": 19840.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "606",
+      "fundCode": "101",
+      "amount": 8720.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "613",
+      "fundCode": "101",
+      "amount": 120.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "617",
+      "fundCode": "101",
+      "amount": 4356.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "628",
+      "fundCode": "101",
+      "amount": 31020.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "678",
+      "fundCode": "101",
+      "amount": 75.0
+    },
+    {
+      "repNo": "04-02",
+      "provCode": "0039",
+      "brCode": "0842",
+      "agyCode": "B1302",
+      "depDate": "2004-07-29",
+      "depNo": "02",
+      "collCode": "131",
+      "fundCode": "187",
+      "amount": 10.0
+    }
+  ],
+  "orBooklets": [
+    {
+      "series": 1,
+      "startNumbers": [
+        5082,
+        5209,
+        5339,
+        5473,
+        5610,
+        5752,
+        5894,
+        6041
+      ]
+    },
+    {
+      "series": 2,
+      "startNumbers": [
+        5540,
+        5678,
+        5925,
+        5966,
+        6219,
+        6267,
+        6425,
+        6585
+      ]
+    },
+    {
+      "series": 3,
+      "startNumbers": [
+        6039,
+        6189,
+        6343,
+        6503,
+        6664,
+        6832,
+        7001,
+        7177
+      ]
+    },
+    {
+      "series": 4,
+      "startNumbers": [
+        6522,
+        6684,
+        6851,
+        7022,
+        7196,
+        7378,
+        7562,
+        7751
+      ]
+    },
+    {
+      "series": 5,
+      "startNumbers": [
+        7043,
+        7219,
+        7399,
+        7584,
+        7774,
+        7968,
+        8167,
+        8372
+      ]
+    },
+    {
+      "series": 6,
+      "startNumbers": [
+        7606,
+        7796,
+        7992,
+        8191,
+        8396,
+        8606,
+        8821,
+        9042
+      ]
+    },
+    {
+      "series": 7,
+      "startNumbers": [
+        8139,
+        8341,
+        8550,
+        8764,
+        8984,
+        9207,
+        9438,
+        9675
+      ]
+    },
+    {
+      "series": 8,
+      "startNumbers": [
+        8709,
+        8926,
+        9149,
+        9378,
+        9612,
+        9852,
+        10099,
+        10351
+      ]
+    },
+    {
+      "series": 9,
+      "startNumbers": [
+        9318,
+        9551,
+        9790,
+        10035,
+        10286,
+        10542,
+        10807,
+        11075
+      ]
+    },
+    {
+      "series": 10,
+      "startNumbers": [
+        9939,
+        10188,
+        10442,
+        10704,
+        10971,
+        11246,
+        11527,
+        11815
+      ]
+    },
+    {
+      "series": 11,
+      "startNumbers": [
+        10535,
+        10798,
+        11068,
+        11344,
+        11629,
+        11920,
+        12218,
+        12522
+      ]
+    },
+    {
+      "series": 12,
+      "startNumbers": [
+        11167,
+        11446,
+        11733,
+        12026,
+        12326,
+        12635,
+        12950,
+        13274
+      ]
+    },
+    {
+      "series": 13,
+      "startNumbers": [
+        11837,
+        12134,
+        12436,
+        12747,
+        13065,
+        13393,
+        13728,
+        14070
+      ]
+    },
+    {
+      "series": 14,
+      "startNumbers": [
+        12546,
+        12861,
+        13182,
+        13512,
+        13850,
+        14196,
+        14551,
+        14914
+      ]
+    },
+    {
+      "series": 15,
+      "startNumbers": [
+        13300,
+        13632,
+        13973,
+        14322,
+        14680,
+        15048,
+        15423,
+        15810
+      ]
+    },
+    {
+      "series": 16,
+      "startNumbers": [
+        14098,
+        14450,
+        14811,
+        15183,
+        15561,
+        15951,
+        16350,
+        16758
+      ]
+    },
+    {
+      "series": 17,
+      "startNumbers": [
+        14944,
+        15317,
+        15700,
+        16092,
+        16496,
+        16908,
+        17331,
+        17764
+      ]
+    },
+    {
+      "series": 18,
+      "startNumbers": [
+        15841,
+        16237,
+        16643,
+        17059,
+        17486,
+        17922,
+        18371,
+        18830
+      ]
+    },
+    {
+      "series": 19,
+      "startNumbers": [
+        16792,
+        17211,
+        17641,
+        18083,
+        18535,
+        18998,
+        19473,
+        19959
+      ]
+    },
+    {
+      "series": 20,
+      "startNumbers": [
+        17799,
+        18244,
+        18699,
+        19168,
+        19647,
+        20138,
+        20641,
+        21158
+      ]
+    },
+    {
+      "series": 21,
+      "startNumbers": [
+        18510,
+        18974,
+        19448,
+        19934,
+        20432,
+        20942,
+        21467,
+        22003
+      ]
+    },
+    {
+      "series": 22,
+      "startNumbers": [
+        19251,
+        19732,
+        20225,
+        20731,
+        21250,
+        21781,
+        22325,
+        22883
+      ]
+    },
+    {
+      "series": 23,
+      "startNumbers": [
+        20020,
+        20521,
+        21035,
+        21561,
+        22098,
+        22652,
+        23218,
+        23799
+      ]
+    },
+    {
+      "series": 24,
+      "startNumbers": [
+        20823,
+        21343,
+        21877,
+        22423,
+        22985,
+        23559,
+        24148,
+        24752
+      ]
+    },
+    {
+      "series": 25,
+      "startNumbers": [
+        21655,
+        22197,
+        22751,
+        23321,
+        23903,
+        24501,
+        25113,
+        25742
+      ]
+    },
+    {
+      "series": 26,
+      "startNumbers": [
+        22521,
+        23084,
+        23662,
+        24253,
+        24859,
+        25480,
+        26118,
+        26771
+      ]
+    },
+    {
+      "series": 27,
+      "startNumbers": [
+        23422,
+        24008,
+        24609,
+        25223,
+        25853,
+        26500,
+        27162,
+        27842
+      ]
+    },
+    {
+      "series": 28,
+      "startNumbers": [
+        24359,
+        24968,
+        25593,
+        26232,
+        26887,
+        27559,
+        28249,
+        28955
+      ]
+    },
+    {
+      "series": 29,
+      "startNumbers": [
+        25333,
+        25967,
+        26615,
+        27281,
+        27964,
+        28663,
+        29379,
+        30113
+      ]
+    },
+    {
+      "series": 30,
+      "startNumbers": [
+        28875,
+        29597,
+        30338,
+        31095,
+        31873,
+        32670,
+        33486,
+        34323
+      ]
+    },
+    {
+      "series": 31,
+      "startNumbers": [
+        40425,
+        41436,
+        42471,
+        43533,
+        44621,
+        45737,
+        46880,
+        48052
+      ]
+    },
+    {
+      "series": 32,
+      "startNumbers": [
+        46200,
+        47355,
+        48539,
+        49753,
+        50996,
+        52271,
+        53578,
+        54917
+      ]
+    },
+    {
+      "series": 33,
+      "startNumbers": [
+        57750,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": 1,
+      "orNumber": 4615467,
+      "orDate": "2023-01-12",
+      "payor": "ELENA P. REGALADO",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 11112.5
+        },
+        {
+          "particularId": "DS67",
+          "amount": 549.33
+        }
+      ],
+      "total": 11661.83,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 2,
+      "orNumber": 4615596,
+      "orDate": "2023-02-06",
+      "payor": "MARIO D. SANTOS",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 350.0
+        }
+      ],
+      "total": 350.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 3,
+      "orNumber": 4615718,
+      "orDate": "2023-03-01",
+      "payor": "Sampaguita Interocean Lines",
+      "office": "MS",
+      "lineItems": [
+        {
+          "particularId": "MS87",
+          "amount": 89343.5
+        }
+      ],
+      "total": 89343.5,
+      "depositoryBank": "BDO",
+      "checkNo": "1173908",
+      "checkDate": "2023-02-27",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 4,
+      "orNumber": 4625146,
+      "orDate": "2023-03-28",
+      "payor": "Amihan Fisheries & Marine Resources / \"MV KABISERA\"",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 29855.0
+        }
+      ],
+      "total": 29855.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 5,
+      "orNumber": 4625269,
+      "orDate": "2023-05-11",
+      "payor": "Northwind Interisland Transport",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 350.0
+        }
+      ],
+      "total": 350.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 6,
+      "orNumber": 4625375,
+      "orDate": "2023-08-18",
+      "payor": "Rizal Strait Towing Corp. / \"MV TALA\"",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 350.0
+        },
+        {
+          "particularId": "DS67",
+          "amount": 350.0
+        }
+      ],
+      "total": 700.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 7,
+      "orNumber": 4625497,
+      "orDate": "2023-12-11",
+      "payor": "Bagwis Marine Services Inc. / \"MV SAMPAGUITA STAR\"",
+      "office": "MS",
+      "lineItems": [
+        {
+          "particularId": "MS87",
+          "amount": 339610.5
+        }
+      ],
+      "total": 339610.5,
+      "depositoryBank": "BDO",
+      "checkNo": "1173974",
+      "checkDate": "2023-11-30",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 8,
+      "orNumber": 4721152,
+      "orDate": "2024-01-30",
+      "payor": "TERESITA L. NAVARRO",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 5975.0
+        }
+      ],
+      "total": 5975.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 9,
+      "orNumber": 4721285,
+      "orDate": "2024-02-23",
+      "payor": "Vantage Point Maritime Holdings / \"MV PAROLA\"",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 1750.0
+        },
+        {
+          "particularId": "DS67",
+          "amount": 78400.0
+        }
+      ],
+      "total": 80150.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 10,
+      "orNumber": 4721413,
+      "orDate": "2024-03-22",
+      "payor": "Baybayin Cargo & Ferries Inc.",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 78775.0
+        },
+        {
+          "particularId": "DS67",
+          "amount": 78775.0
+        },
+        {
+          "particularId": "DS67",
+          "amount": 78775.0
+        },
+        {
+          "particularId": "DS67",
+          "amount": 236325.0
+        }
+      ],
+      "total": 472650.0,
+      "depositoryBank": "MBTC",
+      "checkNo": "2463821",
+      "checkDate": "2024-03-21",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 11,
+      "orNumber": 4721536,
+      "orDate": "2024-05-07",
+      "payor": "CORAZON T. VILLAMOR",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 500.0
+        }
+      ],
+      "total": 500.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 12,
+      "orNumber": 4721649,
+      "orDate": "2024-08-20",
+      "payor": "Tres Marias Interisland Shipping, Inc. / \"MV BANTAY-DAGAT\"",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 18375.0
+        },
+        {
+          "particularId": "DS68",
+          "amount": 9187.5
+        },
+        {
+          "particularId": "DS68",
+          "amount": 5736.0
+        }
+      ],
+      "total": 33298.5,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 13,
+      "orNumber": 4721927,
+      "orDate": "2024-11-27",
+      "payor": "Silangan Ferries & Cargo, Inc. / \"MV TALA\"",
+      "office": "MS",
+      "lineItems": [
+        {
+          "particularId": "MS87",
+          "amount": 74318.1
+        }
+      ],
+      "total": 74318.1,
+      "depositoryBank": "BDO",
+      "checkNo": "974890",
+      "checkDate": "2024-11-14",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 14,
+      "orNumber": 4721867,
+      "orDate": "2025-02-03",
+      "payor": "ANTONIO J. MERCADO",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS67",
+          "amount": 20612.7
+        },
+        {
+          "particularId": "DS68",
+          "amount": 10306.35
+        }
+      ],
+      "total": 30919.05,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 15,
+      "orNumber": 4760176,
+      "orDate": "2025-03-12",
+      "payor": "Bagwis Marine Services Inc. / \"MV BIYAHENG LAKBAY\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF04",
+          "amount": 0.5
+        }
+      ],
+      "total": 0.5,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 16,
+      "orNumber": 4760310,
+      "orDate": "2025-03-28",
+      "payor": "Coastal Bridge Shipping Co.",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF02",
+          "amount": 70.0
+        }
+      ],
+      "total": 70.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 17,
+      "orNumber": 4759868,
+      "orDate": "2025-04-14",
+      "payor": "Rizal Strait Towing Corp. / \"MV MUTYA NG DAGAT\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 1052000.0
+        }
+      ],
+      "total": 1052000.0,
+      "depositoryBank": "LBP",
+      "checkNo": "707229",
+      "checkDate": "2025-04-14",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 18,
+      "orNumber": 4759917,
+      "orDate": "2025-04-29",
+      "payor": "Sampaguita Interocean Lines / \"MV PAROLA\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 21700.0
+        }
+      ],
+      "total": 21700.0,
+      "depositoryBank": "LBP",
+      "checkNo": "707267",
+      "checkDate": "2025-04-29",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 19,
+      "orNumber": 4742169,
+      "orDate": "2025-05-13",
+      "payor": "Rizal Strait Towing Corp.",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 18600.0
+        }
+      ],
+      "total": 18600.0,
+      "depositoryBank": "LBP",
+      "checkNo": "707311",
+      "checkDate": "2025-05-13",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 20,
+      "orNumber": 4795151,
+      "orDate": "2025-05-26",
+      "payor": "Northwind Interisland Transport / \"MV SAMPAGUITA STAR\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF02",
+          "amount": 70.0
+        }
+      ],
+      "total": 70.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 21,
+      "orNumber": 4795223,
+      "orDate": "2025-06-05",
+      "payor": "Vantage Point Maritime Holdings",
+      "office": "MD",
+      "lineItems": [
+        {
+          "particularId": "MD21",
+          "amount": 16000.0
+        }
+      ],
+      "total": 16000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 22,
+      "orNumber": 4742346,
+      "orDate": "2025-06-25",
+      "payor": "Malinis Bay Shipmanagement Corp. / \"MV BAKAS NG ALON\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 17900.0
+        }
+      ],
+      "total": 17900.0,
+      "depositoryBank": "LBP",
+      "checkNo": "707460",
+      "checkDate": "2025-06-25",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 23,
+      "orNumber": 4795373,
+      "orDate": "2025-07-07",
+      "payor": "Amihan Fisheries & Marine Resources / \"MV BIYAHENG LAKBAY\"",
+      "office": "MD",
+      "lineItems": [
+        {
+          "particularId": "MD21",
+          "amount": 16000.0
+        }
+      ],
+      "total": 16000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 24,
+      "orNumber": 4742463,
+      "orDate": "2025-07-21",
+      "payor": "Vantage Point Maritime Holdings / \"MV LUNTIAN BUHAY\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF96",
+          "amount": 810.0
+        }
+      ],
+      "total": 810.0,
+      "depositoryBank": "LBP",
+      "checkNo": "707572",
+      "checkDate": "2025-07-21",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 25,
+      "orNumber": 4742539,
+      "orDate": "2025-08-05",
+      "payor": "ROSARIO N. DIMAANO",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 5230.0
+        }
+      ],
+      "total": 5230.0,
+      "depositoryBank": "LBP",
+      "checkNo": "712226",
+      "checkDate": "2025-08-05",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 26,
+      "orNumber": 4759962,
+      "orDate": "2025-08-19",
+      "payor": "Bantayog Maritime Corp. / \"MV SAMPAGUITA STAR\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AFXX",
+          "amount": 0
+        }
+      ],
+      "total": 0,
+      "depositoryBank": "LBP",
+      "checkNo": "675348",
+      "checkDate": "2025-08-05",
+      "collector": "",
+      "cashier": "",
+      "printed": false,
+      "voided": false
+    },
+    {
+      "id": 27,
+      "orNumber": 4795658,
+      "orDate": "2025-09-02",
+      "payor": "Baybayin Cargo & Ferries Inc. / \"MV BAKAS NG ALON\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF23",
+          "amount": 3750.0
+        }
+      ],
+      "total": 3750.0,
+      "depositoryBank": "LBP",
+      "checkNo": "1923403",
+      "checkDate": "2025-08-28",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 28,
+      "orNumber": 4795742,
+      "orDate": "2025-09-15",
+      "payor": "Pacific Crest Lighterage & Towage / \"MV KABISERA\"",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS99",
+          "amount": 1000.0
+        }
+      ],
+      "total": 1000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 29,
+      "orNumber": 4742735,
+      "orDate": "2025-09-29",
+      "payor": "Rizal Strait Towing Corp.",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 31967.46
+        }
+      ],
+      "total": 31967.46,
+      "depositoryBank": "LBP",
+      "checkNo": "712413",
+      "checkDate": "2025-09-29",
+      "collector": "collector1",
+      "cashier": "",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 30,
+      "orNumber": 4795915,
+      "orDate": "2025-10-10",
+      "payor": "TERESITA L. NAVARRO",
+      "office": "FO",
+      "lineItems": [
+        {
+          "particularId": "FO98",
+          "amount": 100000.0
+        }
+      ],
+      "total": 100000.0,
+      "depositoryBank": "BDO",
+      "checkNo": "0998982",
+      "checkDate": "2025-10-08",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 31,
+      "orNumber": 4795995,
+      "orDate": "2025-10-22",
+      "payor": "FERDINAND A. CATAPANG",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF23",
+          "amount": 49483.0
+        }
+      ],
+      "total": 49483.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 32,
+      "orNumber": 4796518,
+      "orDate": "2025-11-06",
+      "payor": "ARMANDO S. BELMONTE",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 51850.0
+        }
+      ],
+      "total": 51850.0,
+      "depositoryBank": "LBP",
+      "checkNo": "712554",
+      "checkDate": "2025-11-06",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 33,
+      "orNumber": 4796169,
+      "orDate": "2025-11-19",
+      "payor": "Sampaguita Interocean Lines",
+      "office": "MS",
+      "lineItems": [
+        {
+          "particularId": "MS16",
+          "amount": 2030.0
+        }
+      ],
+      "total": 2030.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 34,
+      "orNumber": 4796272,
+      "orDate": "2025-11-28",
+      "payor": "CORAZON T. VILLAMOR",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF22",
+          "amount": 15495.54
+        }
+      ],
+      "total": 15495.54,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 35,
+      "orNumber": 4796627,
+      "orDate": "2025-12-11",
+      "payor": "ELENA P. REGALADO",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF96",
+          "amount": 480.0
+        }
+      ],
+      "total": 480.0,
+      "depositoryBank": "LBP",
+      "checkNo": "712670",
+      "checkDate": "2025-12-11",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 36,
+      "orNumber": 4796469,
+      "orDate": "2025-12-19",
+      "payor": "ROSARIO N. DIMAANO",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS14",
+          "amount": 1000.0
+        },
+        {
+          "particularId": "DS14",
+          "amount": 1000.0
+        }
+      ],
+      "total": 2000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 37,
+      "orNumber": 4796711,
+      "orDate": "2026-01-12",
+      "payor": "Pacific Crest Lighterage & Towage",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 2570400.0
+        }
+      ],
+      "total": 2570400.0,
+      "depositoryBank": "LBP",
+      "checkNo": "712749",
+      "checkDate": "2026-01-12",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 38,
+      "orNumber": 2632155,
+      "orDate": "2026-01-21",
+      "payor": "Baybayin Cargo & Ferries Inc. / \"MV DAGAT-DAGATAN\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF02",
+          "amount": 70.0
+        }
+      ],
+      "total": 70.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 39,
+      "orNumber": 4796784,
+      "orDate": "2026-01-30",
+      "payor": "Isla Verde Shipyard & Drydock Corp. / \"MV HANGIN AT ALON\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 40500.0
+        }
+      ],
+      "total": 40500.0,
+      "depositoryBank": "LBP",
+      "checkNo": "712822",
+      "checkDate": "2026-01-30",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 40,
+      "orNumber": 2632343,
+      "orDate": "2026-02-11",
+      "payor": "RICARDO M. BAUTISTA",
+      "office": "DS",
+      "lineItems": [
+        {
+          "particularId": "DS23",
+          "amount": 1000.0
+        }
+      ],
+      "total": 1000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 41,
+      "orNumber": 2632442,
+      "orDate": "2026-02-20",
+      "payor": "Bagwis Marine Services Inc. / \"MV BAKAS NG ALON\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF02",
+          "amount": 140.0
+        }
+      ],
+      "total": 140.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 42,
+      "orNumber": 2632533,
+      "orDate": "2026-03-04",
+      "payor": "Vantage Point Maritime Holdings / \"MV SAMPAGUITA STAR\"",
+      "office": "OS",
+      "lineItems": [
+        {
+          "particularId": "OS01",
+          "amount": 100.0
+        }
+      ],
+      "total": 100.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 43,
+      "orNumber": 2632637,
+      "orDate": "2026-03-16",
+      "payor": "Amihan Fisheries & Marine Resources / \"MV HANGIN AT ALON\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF02",
+          "amount": 100.0
+        }
+      ],
+      "total": 100.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 44,
+      "orNumber": 2632736,
+      "orDate": "2026-03-25",
+      "payor": "LOURDES G. ESPINO",
+      "office": "OS",
+      "lineItems": [
+        {
+          "particularId": "OS01",
+          "amount": 11100.0
+        },
+        {
+          "particularId": "OS96",
+          "amount": 60.0
+        }
+      ],
+      "total": 11160.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 45,
+      "orNumber": 2632837,
+      "orDate": "2026-04-07",
+      "payor": "LOURDES G. ESPINO",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF22",
+          "amount": 1325.39
+        }
+      ],
+      "total": 1325.39,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 46,
+      "orNumber": 2632948,
+      "orDate": "2026-04-16",
+      "payor": "MARIO D. SANTOS",
+      "office": "ML",
+      "lineItems": [
+        {
+          "particularId": "ML98",
+          "amount": 10000.0
+        }
+      ],
+      "total": 10000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 47,
+      "orNumber": 2657417,
+      "orDate": "2026-04-21",
+      "payor": "Baybayin Cargo & Ferries Inc. / \"MV HANGIN AT ALON\"",
+      "office": "ML",
+      "lineItems": [
+        {
+          "particularId": "ML98",
+          "amount": 10000.0
+        }
+      ],
+      "total": 10000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 48,
+      "orNumber": 2657536,
+      "orDate": "2026-04-24",
+      "payor": "Rizal Strait Towing Corp. / \"MV BIYAHENG LAKBAY\"",
+      "office": "ML",
+      "lineItems": [
+        {
+          "particularId": "ML98",
+          "amount": 10000.0
+        }
+      ],
+      "total": 10000.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 49,
+      "orNumber": 2657649,
+      "orDate": "2026-04-30",
+      "payor": "Malinis Bay Shipmanagement Corp. / \"MV DAGAT-DAGATAN\"",
+      "office": "OS",
+      "lineItems": [
+        {
+          "particularId": "OS01",
+          "amount": 11000.0
+        },
+        {
+          "particularId": "OS96",
+          "amount": 60.0
+        }
+      ],
+      "total": 11060.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 50,
+      "orNumber": 2657739,
+      "orDate": "2026-05-13",
+      "payor": "TERESITA L. NAVARRO",
+      "office": "OS",
+      "lineItems": [
+        {
+          "particularId": "OS01",
+          "amount": 11000.0
+        },
+        {
+          "particularId": "OS96",
+          "amount": 60.0
+        }
+      ],
+      "total": 11060.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 51,
+      "orNumber": 2657828,
+      "orDate": "2026-05-28",
+      "payor": "Sampaguita Interocean Lines / \"MV HANGIN AT ALON\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF02",
+          "amount": 70.0
+        }
+      ],
+      "total": 70.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 52,
+      "orNumber": 2655553,
+      "orDate": "2026-06-05",
+      "payor": "Kalayaan Star Shipping Lines / \"MV BANTAY-DAGAT\"",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF96",
+          "amount": 1770.0
+        }
+      ],
+      "total": 1770.0,
+      "depositoryBank": "LBP",
+      "checkNo": "721937",
+      "checkDate": "2026-06-05",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 53,
+      "orNumber": 2655596,
+      "orDate": "2026-06-19",
+      "payor": "ELENA P. REGALADO",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 28559.06
+        }
+      ],
+      "total": 28559.06,
+      "depositoryBank": "LBP",
+      "checkNo": "721983",
+      "checkDate": "2026-06-19",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 54,
+      "orNumber": 2655633,
+      "orDate": "2026-06-30",
+      "payor": "LOURDES G. ESPINO",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF30",
+          "amount": 40530.0
+        }
+      ],
+      "total": 40530.0,
+      "depositoryBank": "LBP",
+      "checkNo": "722020",
+      "checkDate": "2026-06-30",
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    },
+    {
+      "id": 55,
+      "orNumber": 2659703,
+      "orDate": "2026-07-13",
+      "payor": "Tres Marias Interisland Shipping, Inc.",
+      "office": "MS",
+      "lineItems": [
+        {
+          "particularId": "MS63",
+          "amount": 1650.0
+        }
+      ],
+      "total": 1650.0,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "collector1",
+      "cashier": "collector1",
+      "printed": true,
+      "voided": false
+    }
+  ],
+  "nextOrNumber": 4796785,
+  "users": [
+    {
+      "username": "admin",
+      "name": "Juan D. Reyes",
+      "position": "IT Administrator",
+      "office": "MI",
+      "level": 1,
+      "supervisor": null,
+      "passwordHash": "da2fda28500c58306c81e31b7045d74d:24c342d9cecb123565d0191bfb4a98b1664585e41df888ee9218985d6bbd3d704f3fbc18b40f54c083195cdd5ab977f726e1f693a4acb324af83d0362b5ef265"
+    },
+    {
+      "username": "cashier1",
+      "name": "Maria L. Santos",
+      "position": "Cashier",
+      "office": "AF",
+      "level": 2,
+      "supervisor": null,
+      "passwordHash": "226785ba00c70547ad1e380ebf355a79:93c27cae25b4ecda231ee944b2590d7faf6d5b1c7feac4400a8fba70608a43ea84c7933a4d83b126a7e73356e79768020f9305d3e1e2cfe22e66d99120de9da5"
+    },
+    {
+      "username": "collector1",
+      "name": "Pedro C. Ramos",
+      "position": "Collecting Officer",
+      "office": "AF",
+      "level": 3,
+      "supervisor": "cashier1",
+      "bondNo": "D1A-26-1000F",
+      "passwordHash": "e92a61eeb652e784882c5f688607f309:918cc1c9a297860ad1c49d99d0a13d2e6986b99e0ff9c2bbabf8bad46d4b13f8d6763b6d0475769d51ee3af1c6c7e07d6cacf62118fdf1d21e4f488d16d7638e"
+    },
+    {
+      "username": "collector2",
+      "name": "Ana M. Torres",
+      "position": "Special Collecting Officer",
+      "office": "AF",
+      "level": 3,
+      "supervisor": "cashier1",
+      "bondNo": "D1A-26-1004F",
+      "passwordHash": "e91306351c63c07bb352f676dc1faabc:3c28ee91eb5c81d022804188a7a628411247f2037b94b77e3deae496ab03731c5fae65fa4f813d6b7afed169b1462e70951e9b1a0254024daedcc1b5e356fe49"
+    }
+  ]
+}
