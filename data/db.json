@@ -125,7 +125,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "40104010 00",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "AF06",
@@ -386,7 +386,7 @@
       "name": "Amendment to BBC Agreement",
       "uacsAccount": "40201010 99",
       "oldAccount": "605",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "DS17",
@@ -395,7 +395,7 @@
       "name": "Amendment to Special Permit",
       "uacsAccount": "40201010 99",
       "oldAccount": "605",
-      "fee": 360.0
+      "fee": 360
     },
     {
       "id": "DS56",
@@ -593,7 +593,7 @@
       "name": "Civil Liability Certificate (CLC)",
       "uacsAccount": "40201040 02",
       "oldAccount": "613",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "DS57",
@@ -674,7 +674,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "40104010 00",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "DS60",
@@ -719,7 +719,7 @@
       "name": "Exportation",
       "uacsAccount": "40201010 02",
       "oldAccount": "605",
-      "fee": 3000.0
+      "fee": 3000
     },
     {
       "id": "DS10",
@@ -809,7 +809,7 @@
       "name": "Perm Conversion of Vess Trading Stat fr Ovs to Dom",
       "uacsAccount": "40301040 01",
       "oldAccount": "605",
-      "fee": 15840.0
+      "fee": 15840
     },
     {
       "id": "DS66",
@@ -836,7 +836,7 @@
       "name": "Pre-Termination of BBC Contract",
       "uacsAccount": "40201010 99",
       "oldAccount": "605",
-      "fee": 600.0
+      "fee": 600
     },
     {
       "id": "DS13",
@@ -845,7 +845,7 @@
       "name": "Re-issuance of Accreditation",
       "uacsAccount": "40201110 01",
       "oldAccount": "606",
-      "fee": 600.0
+      "fee": 600
     },
     {
       "id": "DS64",
@@ -899,7 +899,7 @@
       "name": "Supernumerary",
       "uacsAccount": "40201010 99",
       "oldAccount": "605",
-      "fee": 3900.0
+      "fee": 3900
     },
     {
       "id": "DS25",
@@ -998,7 +998,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "40104010 00",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "EO98",
@@ -1097,7 +1097,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "40104010 00",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "FO17",
@@ -1268,7 +1268,7 @@
       "name": "UP Legal Research Fee",
       "uacsAccount": "20201050 01",
       "oldAccount": "131",
-      "fee": 10.0
+      "fee": 10
     },
     {
       "id": "FO19",
@@ -1295,7 +1295,7 @@
       "name": "Accr of Maritime Training Ctr (Accreditation Fee)",
       "uacsAccount": "40201110 01",
       "oldAccount": "606",
-      "fee": 15000.0
+      "fee": 15000
     },
     {
       "id": "MD36",
@@ -1304,7 +1304,7 @@
       "name": "Accr of Maritime Training Ctr (Filing Fee)",
       "uacsAccount": "40201110 01",
       "oldAccount": "606",
-      "fee": 250.0
+      "fee": 250
     },
     {
       "id": "MD37",
@@ -1313,7 +1313,7 @@
       "name": "Accr of Maritime Training Ctr (Inspection Fee)",
       "uacsAccount": "40201100 00",
       "oldAccount": "617",
-      "fee": 200.0
+      "fee": 200
     },
     {
       "id": "MD38",
@@ -1322,7 +1322,7 @@
       "name": "Accr of Maritime Training Ctr (Re-inspection Fee)",
       "uacsAccount": "",
       "oldAccount": "617",
-      "fee": 250.0
+      "fee": 250
     },
     {
       "id": "MD46",
@@ -1340,7 +1340,7 @@
       "name": "Apprentice Logbook /Training Record Book",
       "uacsAccount": "",
       "oldAccount": "628",
-      "fee": 100.0
+      "fee": 100
     },
     {
       "id": "MD04",
@@ -1349,7 +1349,7 @@
       "name": "Authentication Of Certificates",
       "uacsAccount": "",
       "oldAccount": "628",
-      "fee": 65.0
+      "fee": 65
     },
     {
       "id": "MD49",
@@ -1412,7 +1412,7 @@
       "name": "Boat Captain/MD Mechanic (License Fee)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 1040.0
+      "fee": 1040
     },
     {
       "id": "MD88",
@@ -1421,7 +1421,7 @@
       "name": "Certification",
       "uacsAccount": "40201040 02",
       "oldAccount": "613",
-      "fee": 160.0
+      "fee": 160
     },
     {
       "id": "MD96",
@@ -1430,7 +1430,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "MD45",
@@ -1448,7 +1448,7 @@
       "name": "Harbor Pilot (Examination Fee)",
       "uacsAccount": "",
       "oldAccount": "628",
-      "fee": 3000.0
+      "fee": 3000
     },
     {
       "id": "MD21",
@@ -1457,7 +1457,7 @@
       "name": "Harbor Pilot (License Fee)",
       "uacsAccount": "40201060 00",
       "oldAccount": "603",
-      "fee": 10000.0
+      "fee": 10000
     },
     {
       "id": "MD22",
@@ -1466,7 +1466,7 @@
       "name": "Harbor Pilot (Re-issuance of License)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 5000.0
+      "fee": 5000
     },
     {
       "id": "MD23",
@@ -1475,7 +1475,7 @@
       "name": "Harbor Pilot (Replacement of Lost/Damaged License)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 5000.0
+      "fee": 5000
     },
     {
       "id": "MD43",
@@ -1484,7 +1484,7 @@
       "name": "MC Book",
       "uacsAccount": "",
       "oldAccount": "678",
-      "fee": 120.0
+      "fee": 120
     },
     {
       "id": "MD47",
@@ -1502,7 +1502,7 @@
       "name": "Major Patron (Exam Fee)",
       "uacsAccount": "",
       "oldAccount": "628",
-      "fee": 500.0
+      "fee": 500
     },
     {
       "id": "MD25",
@@ -1511,7 +1511,7 @@
       "name": "Major Patron (License Fee)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 1300.0
+      "fee": 1300
     },
     {
       "id": "MD27",
@@ -1520,7 +1520,7 @@
       "name": "Major Patron (Repl Lost/Damaged License)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 1000.0
+      "fee": 1000
     },
     {
       "id": "MD26",
@@ -1529,7 +1529,7 @@
       "name": "Major Patron (Revalidation of License)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 800.0
+      "fee": 800
     },
     {
       "id": "MD52",
@@ -1583,7 +1583,7 @@
       "name": "Minor Patron (Exam Fee)",
       "uacsAccount": "",
       "oldAccount": "628",
-      "fee": 400.0
+      "fee": 400
     },
     {
       "id": "MD29",
@@ -1592,7 +1592,7 @@
       "name": "Minor Patron (License Fee)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 900.0
+      "fee": 900
     },
     {
       "id": "MD31",
@@ -1601,7 +1601,7 @@
       "name": "Minor Patron (Repl of  Lost/Damaged License)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 900.0
+      "fee": 900
     },
     {
       "id": "MD30",
@@ -1610,7 +1610,7 @@
       "name": "Minor Patron (Revalidation of License)",
       "uacsAccount": "",
       "oldAccount": "603",
-      "fee": 700.0
+      "fee": 700
     },
     {
       "id": "MD54",
@@ -1673,7 +1673,7 @@
       "name": "D-COC (Regular)",
       "uacsAccount": "",
       "oldAccount": "628",
-      "fee": 800.0
+      "fee": 800
     },
     {
       "id": "MD03",
@@ -1691,7 +1691,7 @@
       "name": "Recurrency Training on SAFENAV Fee",
       "uacsAccount": "",
       "oldAccount": "622",
-      "fee": 3500.0
+      "fee": 3500
     },
     {
       "id": "MD17",
@@ -1700,7 +1700,7 @@
       "name": "SIRB:  On Board",
       "uacsAccount": "",
       "oldAccount": "621",
-      "fee": 1500.0
+      "fee": 1500
     },
     {
       "id": "MD06",
@@ -1709,7 +1709,7 @@
       "name": "SIRB:  Re/Issuance  (Expedite)",
       "uacsAccount": "",
       "oldAccount": "621",
-      "fee": 1500.0
+      "fee": 1500
     },
     {
       "id": "MD05",
@@ -1718,7 +1718,7 @@
       "name": "SIRB:  Re/Issuance (Regular)",
       "uacsAccount": "",
       "oldAccount": "621",
-      "fee": 800.0
+      "fee": 800
     },
     {
       "id": "MDXX",
@@ -1799,7 +1799,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "ML98",
@@ -2258,7 +2258,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "40104010 00",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "MS72",
@@ -2321,7 +2321,7 @@
       "name": "Fishing Vessel Safety Certificate (FVSC)",
       "uacsAccount": "40201040 02",
       "oldAccount": "617",
-      "fee": 1500.0
+      "fee": 1500
     },
     {
       "id": "MS52",
@@ -2582,7 +2582,7 @@
       "name": "SP to Navigate/Non-Paying Pass/Tow/Operate",
       "uacsAccount": "40201010 99",
       "oldAccount": "605",
-      "fee": 480.0
+      "fee": 480
     },
     {
       "id": "MS36",
@@ -2681,7 +2681,7 @@
       "name": "Accr of Ovs Shpg Co (MC 33A, s. 1990)",
       "uacsAccount": "40201110 01",
       "oldAccount": "606",
-      "fee": 8000.0
+      "fee": 8000
     },
     {
       "id": "OS03",
@@ -2699,7 +2699,7 @@
       "name": "Accr under M.C. No. 9",
       "uacsAccount": "40201110 01",
       "oldAccount": "606",
-      "fee": 3600.0
+      "fee": 3600
     },
     {
       "id": "OS13",
@@ -2726,7 +2726,7 @@
       "name": "Amendment to Charter",
       "uacsAccount": "40201010 99",
       "oldAccount": "605",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "OS33",
@@ -2744,7 +2744,7 @@
       "name": "Authority to Export Vessel",
       "uacsAccount": "40201010 02",
       "oldAccount": "605",
-      "fee": 3000.0
+      "fee": 3000
     },
     {
       "id": "OS22",
@@ -2753,7 +2753,7 @@
       "name": "Cargo Ship Safety Construction Cert (CSSCC)",
       "uacsAccount": "40201040 02",
       "oldAccount": "613",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "OS23",
@@ -2762,7 +2762,7 @@
       "name": "Cargo Ship Safety Equipment Cert (CSSEC)",
       "uacsAccount": "40201040 02",
       "oldAccount": "613",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "OS34",
@@ -2789,7 +2789,7 @@
       "name": "Certification",
       "uacsAccount": "40201040 02",
       "oldAccount": "613",
-      "fee": 120.0
+      "fee": 120
     },
     {
       "id": "OS09",
@@ -2816,7 +2816,7 @@
       "name": "Change of Name/Reservation of Vessel Name",
       "uacsAccount": "40201020 00",
       "oldAccount": "628",
-      "fee": 360.0
+      "fee": 360
     },
     {
       "id": "OS35",
@@ -2834,7 +2834,7 @@
       "name": "Continuous Synopsis Record",
       "uacsAccount": "40201020 00",
       "oldAccount": "606",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "OS18",
@@ -2852,7 +2852,7 @@
       "name": "Dispensation Permit",
       "uacsAccount": "40201010 02",
       "oldAccount": "605",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "OS96",
@@ -2861,7 +2861,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "40104010 00",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "OS26",
@@ -2924,7 +2924,7 @@
       "name": "IntlTonnage Meas Cert",
       "uacsAccount": "40201040 02",
       "oldAccount": "613",
-      "fee": 315.0
+      "fee": 315
     },
     {
       "id": "OS36",
@@ -2933,7 +2933,7 @@
       "name": "Letter Authorization to Class",
       "uacsAccount": "40301040 01",
       "oldAccount": "608",
-      "fee": 1000.0
+      "fee": 1000
     },
     {
       "id": "OS07",
@@ -2978,7 +2978,7 @@
       "name": "Passenger Ship Safety Certificate (PSSC)",
       "uacsAccount": "40201040 02",
       "oldAccount": "613",
-      "fee": 1200.0
+      "fee": 1200
     },
     {
       "id": "OS19",
@@ -2996,7 +2996,7 @@
       "name": "Reg of Eng & Deck Logbook/Rollbook & Other Books",
       "uacsAccount": "40201020 00",
       "oldAccount": "606",
-      "fee": 250.0
+      "fee": 250
     },
     {
       "id": "OS38",
@@ -3032,7 +3032,7 @@
       "name": "Surcharge",
       "uacsAccount": "40201140 00",
       "oldAccount": "609",
-      "fee": 1000.0
+      "fee": 1000
     },
     {
       "id": "OS20",
@@ -3050,7 +3050,7 @@
       "name": "Vessel Acq thru BB Chartering",
       "uacsAccount": "40201010 99",
       "oldAccount": "605",
-      "fee": 18720.0
+      "fee": 18720
     },
     {
       "id": "OS04",
@@ -3185,7 +3185,7 @@
       "name": "Accr of Marine Surveying Company",
       "uacsAccount": "40201110 01",
       "oldAccount": "606",
-      "fee": 6000.0
+      "fee": 6000
     },
     {
       "id": "SR05",
@@ -3257,7 +3257,7 @@
       "name": "Business License Plate",
       "uacsAccount": "40201990 99",
       "oldAccount": "608",
-      "fee": 500.0
+      "fee": 500
     },
     {
       "id": "SR11",
@@ -3302,7 +3302,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "40104010 00",
       "oldAccount": "553",
-      "fee": 15.0
+      "fee": 15
     },
     {
       "id": "SR03",
@@ -3545,7 +3545,7 @@
       "name": "Certificate of Proficiency (COP)",
       "uacsAccount": "",
       "oldAccount": "613",
-      "fee": 170.0
+      "fee": 170
     },
     {
       "id": "ST02",
@@ -4130,7 +4130,7 @@
       "name": "Computerized Re-sit Examination",
       "uacsAccount": "",
       "oldAccount": "628",
-      "fee": 1000.0
+      "fee": 1000
     },
     {
       "id": "ST66",
@@ -4139,7 +4139,7 @@
       "name": "STCW Certificate of Endorsement (5 years validity)",
       "uacsAccount": "",
       "oldAccount": "613",
-      "fee": 970.0
+      "fee": 970
     },
     {
       "id": "ST67",
@@ -4148,7 +4148,7 @@
       "name": "STCW Certificate of Competency (5 years validity(",
       "uacsAccount": "",
       "oldAccount": "613",
-      "fee": 970.0
+      "fee": 970
     },
     {
       "id": "ST90",
@@ -4175,7 +4175,7 @@
       "name": "Documentary Stamp",
       "uacsAccount": "",
       "oldAccount": "553",
-      "fee": 30.0
+      "fee": 30
     },
     {
       "id": "MD62",
@@ -4184,7 +4184,7 @@
       "name": "Seafarer's Identity Document (SID)",
       "uacsAccount": "",
       "oldAccount": "621",
-      "fee": 600.0
+      "fee": 600
     },
     {
       "id": "MS86",
@@ -4193,7 +4193,7 @@
       "name": "Indorsements",
       "uacsAccount": "40201040 03",
       "oldAccount": "608",
-      "fee": 900.0
+      "fee": 900
     },
     {
       "id": "MS87",
@@ -5663,7 +5663,7 @@
       "depNo": "01",
       "collCode": "103",
       "fundCode": "101",
-      "amount": 5000.0
+      "amount": 5000
     },
     {
       "repNo": "04-01",
@@ -5674,7 +5674,7 @@
       "depNo": "01",
       "collCode": "104",
       "fundCode": "101",
-      "amount": 4545.0
+      "amount": 4545
     },
     {
       "repNo": "04-01",
@@ -5685,7 +5685,7 @@
       "depNo": "01",
       "collCode": "123",
       "fundCode": "101",
-      "amount": 3000.0
+      "amount": 3000
     },
     {
       "repNo": "04-01",
@@ -5696,7 +5696,7 @@
       "depNo": "01",
       "collCode": "682",
       "fundCode": "101",
-      "amount": 500.0
+      "amount": 500
     },
     {
       "repNo": "04-02",
@@ -5707,7 +5707,7 @@
       "depNo": "02",
       "collCode": "603",
       "fundCode": "101",
-      "amount": 12600.0
+      "amount": 12600
     },
     {
       "repNo": "04-02",
@@ -5718,7 +5718,7 @@
       "depNo": "02",
       "collCode": "605",
       "fundCode": "101",
-      "amount": 19840.0
+      "amount": 19840
     },
     {
       "repNo": "04-02",
@@ -5729,7 +5729,7 @@
       "depNo": "02",
       "collCode": "606",
       "fundCode": "101",
-      "amount": 8720.0
+      "amount": 8720
     },
     {
       "repNo": "04-02",
@@ -5740,7 +5740,7 @@
       "depNo": "02",
       "collCode": "613",
       "fundCode": "101",
-      "amount": 120.0
+      "amount": 120
     },
     {
       "repNo": "04-02",
@@ -5751,7 +5751,7 @@
       "depNo": "02",
       "collCode": "617",
       "fundCode": "101",
-      "amount": 4356.0
+      "amount": 4356
     },
     {
       "repNo": "04-02",
@@ -5762,7 +5762,7 @@
       "depNo": "02",
       "collCode": "628",
       "fundCode": "101",
-      "amount": 31020.0
+      "amount": 31020
     },
     {
       "repNo": "04-02",
@@ -5773,7 +5773,7 @@
       "depNo": "02",
       "collCode": "678",
       "fundCode": "101",
-      "amount": 75.0
+      "amount": 75
     },
     {
       "repNo": "04-02",
@@ -5784,7 +5784,7 @@
       "depNo": "02",
       "collCode": "131",
       "fundCode": "187",
-      "amount": 10.0
+      "amount": 10
     }
   ],
   "orBooklets": [
@@ -6253,10 +6253,10 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 350.0
+          "amount": 350
         }
       ],
-      "total": 350.0,
+      "total": 350,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6295,10 +6295,10 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 29855.0
+          "amount": 29855
         }
       ],
-      "total": 29855.0,
+      "total": 29855,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6316,10 +6316,10 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 350.0
+          "amount": 350
         }
       ],
-      "total": 350.0,
+      "total": 350,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6337,14 +6337,14 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 350.0
+          "amount": 350
         },
         {
           "particularId": "DS67",
-          "amount": 350.0
+          "amount": 350
         }
       ],
-      "total": 700.0,
+      "total": 700,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6383,10 +6383,10 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 5975.0
+          "amount": 5975
         }
       ],
-      "total": 5975.0,
+      "total": 5975,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6404,14 +6404,14 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 1750.0
+          "amount": 1750
         },
         {
           "particularId": "DS67",
-          "amount": 78400.0
+          "amount": 78400
         }
       ],
-      "total": 80150.0,
+      "total": 80150,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6429,22 +6429,22 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 78775.0
+          "amount": 78775
         },
         {
           "particularId": "DS67",
-          "amount": 78775.0
+          "amount": 78775
         },
         {
           "particularId": "DS67",
-          "amount": 78775.0
+          "amount": 78775
         },
         {
           "particularId": "DS67",
-          "amount": 236325.0
+          "amount": 236325
         }
       ],
-      "total": 472650.0,
+      "total": 472650,
       "depositoryBank": "MBTC",
       "checkNo": "2463821",
       "checkDate": "2024-03-21",
@@ -6462,10 +6462,10 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 500.0
+          "amount": 500
         }
       ],
-      "total": 500.0,
+      "total": 500,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6483,7 +6483,7 @@
       "lineItems": [
         {
           "particularId": "DS67",
-          "amount": 18375.0
+          "amount": 18375
         },
         {
           "particularId": "DS68",
@@ -6491,7 +6491,7 @@
         },
         {
           "particularId": "DS68",
-          "amount": 5736.0
+          "amount": 5736
         }
       ],
       "total": 33298.5,
@@ -6579,10 +6579,10 @@
       "lineItems": [
         {
           "particularId": "AF02",
-          "amount": 70.0
+          "amount": 70
         }
       ],
-      "total": 70.0,
+      "total": 70,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6600,10 +6600,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 1052000.0
+          "amount": 1052000
         }
       ],
-      "total": 1052000.0,
+      "total": 1052000,
       "depositoryBank": "LBP",
       "checkNo": "707229",
       "checkDate": "2025-04-14",
@@ -6621,10 +6621,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 21700.0
+          "amount": 21700
         }
       ],
-      "total": 21700.0,
+      "total": 21700,
       "depositoryBank": "LBP",
       "checkNo": "707267",
       "checkDate": "2025-04-29",
@@ -6642,10 +6642,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 18600.0
+          "amount": 18600
         }
       ],
-      "total": 18600.0,
+      "total": 18600,
       "depositoryBank": "LBP",
       "checkNo": "707311",
       "checkDate": "2025-05-13",
@@ -6663,10 +6663,10 @@
       "lineItems": [
         {
           "particularId": "AF02",
-          "amount": 70.0
+          "amount": 70
         }
       ],
-      "total": 70.0,
+      "total": 70,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6684,10 +6684,10 @@
       "lineItems": [
         {
           "particularId": "MD21",
-          "amount": 16000.0
+          "amount": 16000
         }
       ],
-      "total": 16000.0,
+      "total": 16000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6705,10 +6705,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 17900.0
+          "amount": 17900
         }
       ],
-      "total": 17900.0,
+      "total": 17900,
       "depositoryBank": "LBP",
       "checkNo": "707460",
       "checkDate": "2025-06-25",
@@ -6726,10 +6726,10 @@
       "lineItems": [
         {
           "particularId": "MD21",
-          "amount": 16000.0
+          "amount": 16000
         }
       ],
-      "total": 16000.0,
+      "total": 16000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6747,10 +6747,10 @@
       "lineItems": [
         {
           "particularId": "AF96",
-          "amount": 810.0
+          "amount": 810
         }
       ],
-      "total": 810.0,
+      "total": 810,
       "depositoryBank": "LBP",
       "checkNo": "707572",
       "checkDate": "2025-07-21",
@@ -6768,10 +6768,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 5230.0
+          "amount": 5230
         }
       ],
-      "total": 5230.0,
+      "total": 5230,
       "depositoryBank": "LBP",
       "checkNo": "712226",
       "checkDate": "2025-08-05",
@@ -6810,10 +6810,10 @@
       "lineItems": [
         {
           "particularId": "AF23",
-          "amount": 3750.0
+          "amount": 3750
         }
       ],
-      "total": 3750.0,
+      "total": 3750,
       "depositoryBank": "LBP",
       "checkNo": "1923403",
       "checkDate": "2025-08-28",
@@ -6831,10 +6831,10 @@
       "lineItems": [
         {
           "particularId": "DS99",
-          "amount": 1000.0
+          "amount": 1000
         }
       ],
-      "total": 1000.0,
+      "total": 1000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6873,10 +6873,10 @@
       "lineItems": [
         {
           "particularId": "FO98",
-          "amount": 100000.0
+          "amount": 100000
         }
       ],
-      "total": 100000.0,
+      "total": 100000,
       "depositoryBank": "BDO",
       "checkNo": "0998982",
       "checkDate": "2025-10-08",
@@ -6894,10 +6894,10 @@
       "lineItems": [
         {
           "particularId": "AF23",
-          "amount": 49483.0
+          "amount": 49483
         }
       ],
-      "total": 49483.0,
+      "total": 49483,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6915,10 +6915,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 51850.0
+          "amount": 51850
         }
       ],
-      "total": 51850.0,
+      "total": 51850,
       "depositoryBank": "LBP",
       "checkNo": "712554",
       "checkDate": "2025-11-06",
@@ -6936,10 +6936,10 @@
       "lineItems": [
         {
           "particularId": "MS16",
-          "amount": 2030.0
+          "amount": 2030
         }
       ],
-      "total": 2030.0,
+      "total": 2030,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -6978,10 +6978,10 @@
       "lineItems": [
         {
           "particularId": "AF96",
-          "amount": 480.0
+          "amount": 480
         }
       ],
-      "total": 480.0,
+      "total": 480,
       "depositoryBank": "LBP",
       "checkNo": "712670",
       "checkDate": "2025-12-11",
@@ -6999,14 +6999,14 @@
       "lineItems": [
         {
           "particularId": "DS14",
-          "amount": 1000.0
+          "amount": 1000
         },
         {
           "particularId": "DS14",
-          "amount": 1000.0
+          "amount": 1000
         }
       ],
-      "total": 2000.0,
+      "total": 2000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7024,10 +7024,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 2570400.0
+          "amount": 2570400
         }
       ],
-      "total": 2570400.0,
+      "total": 2570400,
       "depositoryBank": "LBP",
       "checkNo": "712749",
       "checkDate": "2026-01-12",
@@ -7045,10 +7045,10 @@
       "lineItems": [
         {
           "particularId": "AF02",
-          "amount": 70.0
+          "amount": 70
         }
       ],
-      "total": 70.0,
+      "total": 70,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7066,10 +7066,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 40500.0
+          "amount": 40500
         }
       ],
-      "total": 40500.0,
+      "total": 40500,
       "depositoryBank": "LBP",
       "checkNo": "712822",
       "checkDate": "2026-01-30",
@@ -7087,10 +7087,10 @@
       "lineItems": [
         {
           "particularId": "DS23",
-          "amount": 1000.0
+          "amount": 1000
         }
       ],
-      "total": 1000.0,
+      "total": 1000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7108,10 +7108,10 @@
       "lineItems": [
         {
           "particularId": "AF02",
-          "amount": 140.0
+          "amount": 140
         }
       ],
-      "total": 140.0,
+      "total": 140,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7129,10 +7129,10 @@
       "lineItems": [
         {
           "particularId": "OS01",
-          "amount": 100.0
+          "amount": 100
         }
       ],
-      "total": 100.0,
+      "total": 100,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7150,10 +7150,10 @@
       "lineItems": [
         {
           "particularId": "AF02",
-          "amount": 100.0
+          "amount": 100
         }
       ],
-      "total": 100.0,
+      "total": 100,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7171,14 +7171,14 @@
       "lineItems": [
         {
           "particularId": "OS01",
-          "amount": 11100.0
+          "amount": 11100
         },
         {
           "particularId": "OS96",
-          "amount": 60.0
+          "amount": 60
         }
       ],
-      "total": 11160.0,
+      "total": 11160,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7217,10 +7217,10 @@
       "lineItems": [
         {
           "particularId": "ML98",
-          "amount": 10000.0
+          "amount": 10000
         }
       ],
-      "total": 10000.0,
+      "total": 10000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7238,10 +7238,10 @@
       "lineItems": [
         {
           "particularId": "ML98",
-          "amount": 10000.0
+          "amount": 10000
         }
       ],
-      "total": 10000.0,
+      "total": 10000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7259,10 +7259,10 @@
       "lineItems": [
         {
           "particularId": "ML98",
-          "amount": 10000.0
+          "amount": 10000
         }
       ],
-      "total": 10000.0,
+      "total": 10000,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7280,14 +7280,14 @@
       "lineItems": [
         {
           "particularId": "OS01",
-          "amount": 11000.0
+          "amount": 11000
         },
         {
           "particularId": "OS96",
-          "amount": 60.0
+          "amount": 60
         }
       ],
-      "total": 11060.0,
+      "total": 11060,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7305,14 +7305,14 @@
       "lineItems": [
         {
           "particularId": "OS01",
-          "amount": 11000.0
+          "amount": 11000
         },
         {
           "particularId": "OS96",
-          "amount": 60.0
+          "amount": 60
         }
       ],
-      "total": 11060.0,
+      "total": 11060,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7330,10 +7330,10 @@
       "lineItems": [
         {
           "particularId": "AF02",
-          "amount": 70.0
+          "amount": 70
         }
       ],
-      "total": 70.0,
+      "total": 70,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7351,10 +7351,10 @@
       "lineItems": [
         {
           "particularId": "AF96",
-          "amount": 1770.0
+          "amount": 1770
         }
       ],
-      "total": 1770.0,
+      "total": 1770,
       "depositoryBank": "LBP",
       "checkNo": "721937",
       "checkDate": "2026-06-05",
@@ -7393,10 +7393,10 @@
       "lineItems": [
         {
           "particularId": "AF30",
-          "amount": 40530.0
+          "amount": 40530
         }
       ],
-      "total": 40530.0,
+      "total": 40530,
       "depositoryBank": "LBP",
       "checkNo": "722020",
       "checkDate": "2026-06-30",
@@ -7414,10 +7414,10 @@
       "lineItems": [
         {
           "particularId": "MS63",
-          "amount": 1650.0
+          "amount": 1650
         }
       ],
-      "total": 1650.0,
+      "total": 1650,
       "depositoryBank": "",
       "checkNo": "",
       "checkDate": null,
@@ -7425,13 +7425,34 @@
       "cashier": "collector1",
       "printed": true,
       "voided": false
+    },
+    {
+      "id": 56,
+      "orNumber": 4796785,
+      "orDate": "2026-07-27",
+      "payor": "gvjhbjmbh",
+      "office": "AF",
+      "lineItems": [
+        {
+          "particularId": "AF22",
+          "amount": 98
+        }
+      ],
+      "total": 98,
+      "depositoryBank": "",
+      "checkNo": "",
+      "checkDate": null,
+      "collector": "cashier1",
+      "cashier": "cashier1",
+      "printed": false,
+      "voided": true
     }
   ],
-  "nextOrNumber": 4796785,
+  "nextOrNumber": 4796786,
   "users": [
     {
       "username": "admin",
-      "name": "Juan D. Reyes",
+      "name": "Benedick F. Cruz",
       "position": "IT Administrator",
       "office": "MI",
       "level": 1,
@@ -7440,8 +7461,8 @@
     },
     {
       "username": "cashier1",
-      "name": "Maria L. Santos",
-      "position": "Cashier",
+      "name": "Nancy G. Soriaga",
+      "position": "Cashier / Administrative Officer V",
       "office": "AF",
       "level": 2,
       "supervisor": null,
@@ -7449,8 +7470,8 @@
     },
     {
       "username": "collector1",
-      "name": "Pedro C. Ramos",
-      "position": "Collecting Officer",
+      "name": "Mike Angielo B. Barrameda",
+      "position": "Collecting Officer / Administrative Assistant II",
       "office": "AF",
       "level": 3,
       "supervisor": "cashier1",
@@ -7459,13 +7480,13 @@
     },
     {
       "username": "collector2",
-      "name": "Ana M. Torres",
-      "position": "Special Collecting Officer",
+      "name": "Tricia Krystel C. Merto",
+      "position": "Collecting Officer / Administrative Aide VI",
       "office": "AF",
       "level": 3,
       "supervisor": "cashier1",
-      "bondNo": "D1A-26-1004F",
-      "passwordHash": "e91306351c63c07bb352f676dc1faabc:3c28ee91eb5c81d022804188a7a628411247f2037b94b77e3deae496ab03731c5fae65fa4f813d6b7afed169b1462e70951e9b1a0254024daedcc1b5e356fe49"
+      "bondNo": "",
+      "passwordHash": "6e118e1322179b15b61893ca6cc8a5d5:1c6c13347e484715f29de9b239ab806a37cdc3176392525f6f1e607031deb51b6c7c3d62cd9a32c5f1266426e4df2cf863bd462be2d300534ee62b130eef07b3"
     }
   ]
 }
